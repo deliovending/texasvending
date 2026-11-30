@@ -41,7 +41,7 @@ export const industryUpdates: Partial<Record<IndustryKey, IndustryUpdate>> = {
 		],
 	},
 	logistics: {
-		date: '2026-12-07',
+		date: '2026-12-06',
 		title: 'Logistics Vending in DFW',
 		label: 'Logistics Vending',
 		audience: 'logistics and distribution centers',
@@ -52,7 +52,7 @@ export const industryUpdates: Partial<Record<IndustryKey, IndustryUpdate>> = {
 		],
 	},
 	manufacturing: {
-		date: '2026-12-14',
+		date: '2026-12-12',
 		title: 'Manufacturing Vending in DFW',
 		label: 'Manufacturing Vending',
 		audience: 'manufacturing plants',
@@ -63,7 +63,7 @@ export const industryUpdates: Partial<Record<IndustryKey, IndustryUpdate>> = {
 		],
 	},
 	offices: {
-		date: '2026-12-21',
+		date: '2026-12-18',
 		title: 'Corporate Office Vending in DFW',
 		label: 'Office Vending',
 		audience: 'corporate offices',
@@ -74,7 +74,7 @@ export const industryUpdates: Partial<Record<IndustryKey, IndustryUpdate>> = {
 		],
 	},
 	hospitals: {
-		date: '2026-12-28',
+		date: '2026-12-24',
 		title: 'Hospital Vending in DFW',
 		label: 'Hospital Vending',
 		audience: 'hospitals and medical offices',
@@ -85,7 +85,7 @@ export const industryUpdates: Partial<Record<IndustryKey, IndustryUpdate>> = {
 		],
 	},
 	education: {
-		date: '2027-01-04',
+		date: '2026-12-30',
 		title: 'Free School Vending Machines in DFW',
 		label: 'School Vending',
 		audience: 'schools and campuses',
@@ -96,7 +96,7 @@ export const industryUpdates: Partial<Record<IndustryKey, IndustryUpdate>> = {
 		],
 	},
 	hospitality: {
-		date: '2027-01-11',
+		date: '2027-01-05',
 		title: 'Hospitality Vending in DFW',
 		label: 'Hospitality Vending',
 		audience: 'hotels, apartments, and venues',
@@ -107,21 +107,21 @@ export const industryUpdates: Partial<Record<IndustryKey, IndustryUpdate>> = {
 		],
 	},
 	fitness: {
-		date: '2027-01-18',
+		date: '2027-01-11',
 		title: 'Gym Vending in DFW',
 		label: 'Gym Vending',
 		audience: 'gyms and fitness centers',
 		spotlights: [],
 	},
 	dealerships: {
-		date: '2027-01-25',
+		date: '2027-01-17',
 		title: 'Auto Dealership Vending in DFW',
 		label: 'Dealership Vending',
 		audience: 'auto dealerships',
 		spotlights: [],
 	},
 	transportation: {
-		date: '2027-02-01',
+		date: '2027-01-23',
 		title: 'Transportation Hub Vending in DFW',
 		label: 'Transportation Vending',
 		audience: 'airports and transportation sites',
