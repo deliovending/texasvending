@@ -32,6 +32,11 @@ const faqs = [
 		answer: 'No. No long-term contract is required.',
 	},
 	{
+		question: 'Where can vending operators find Texas vending meetups and suppliers?',
+		answer:
+			'The Texas Merchandise Vending Association (TMVA) holds member events for the Texas vending and coffee industry, and the National Automatic Merchandising Association (NAMA) runs The NAMA Show, where operators meet equipment and product suppliers.',
+	},
+	{
 		question: 'How do I reach your team?',
 		answer: `Call ${PHONE_DISPLAY} or email ${EMAIL}. Local technicians respond to reported service issues within 24 hours, including after hours.`,
 	},
@@ -100,6 +105,32 @@ const faqs = [
 			Find us at {ADDRESS.street}, {ADDRESS.city}, {ADDRESS.region} {ADDRESS.postalCode}. Call <a href={`tel:${PHONE_TEL}`}>{PHONE_DISPLAY}</a>, email <a href={`mailto:${EMAIL}`}>{EMAIL}</a>, or see the <a href="/about-us/cities/">cities we serve</a>.
 		</p>
 	</MediaSection>
+
+	<!-- Industry resources for vending operators (owner request, 2026-11-30); keep links to real associations only -->
+	<section id="industry-resources" class="mx-auto max-w-3xl px-4 py-12 text-lg leading-relaxed text-slate-700 [&_a]:font-semibold [&_a]:text-brand [&_a:hover]:underline [&_li]:mt-2 [&_p]:mt-4 [&_ul]:mt-4 [&_ul]:list-disc [&_ul]:pl-6">
+		<p class="eyebrow !mt-0">Texas vending industry resources</p>
+		<h2 class="mt-3 text-4xl uppercase text-slate-900">For Fellow Vending Operators</h2>
+		<p>
+			Most of our work is for businesses that want vending service, but we also hear from people in the trade. If you are
+			looking for vending business growth in Texas, Texas vending meetups, or a vending supplier directory in Texas, these
+			are good places to start:
+		</p>
+		<ul>
+			<li>
+				<a href="https://www.tmva.org/" rel="noopener">Texas Merchandise Vending Association (TMVA)</a>: the state
+				association for the vending and coffee industry, with member events and legislative advocacy in Austin.
+			</li>
+			<li>
+				<a href="https://www.namanow.org/" rel="noopener">National Automatic Merchandising Association (NAMA)</a>: the
+				national association. Its trade show, The NAMA Show, is where operators meet equipment and product suppliers; the
+				2027 show is set for May 5–7 in New Orleans.
+			</li>
+		</ul>
+		<p>
+			Need a machine repaired or moved in North Texas? We <a href="/our-services/vending-repair/">repair</a> and
+			<a href="/our-services/vending-moving/">move</a> vending equipment no matter who supplied it.
+		</p>
+	</section>
 
 	<Testimonials />
 </ServiceLayout>
