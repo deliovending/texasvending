@@ -1,0 +1,120 @@
+---
+import ServiceLayout from '../../layouts/ServiceLayout.astro';
+import MediaSection from '../../components/MediaSection.astro';
+import MidCTA from '../../components/MidCTA.astro';
+import hero from '../../assets/services/vending-machine/snack-drink-vending-machines.jpeg';
+import cardPay from '../../assets/services/vending-machine/card-payment-vending-machine.jpg';
+import technician from '../../assets/services/our-services/technician-inspecting-vending-machine.jpg';
+import selfCheckout from '../../assets/services/micro-markets/micro-market-self-checkout.jpg';
+
+// No-contract vending landing page (owner request, 2026-12-03). Keywords: no contract vending service dfw;
+// vending machine no contract dallas; no contract vending dallas. Verified fact: no LONG-TERM contract is
+// required. Do not claim there is no agreement of any kind or state notice/removal terms unless the owner confirms them.
+const faqs = [
+	{
+		question: 'What is no-contract vending?',
+		answer:
+			'No-contract vending means you get vending machines, micro markets, or smart coolers without signing a long-term contract. Texas Vending installs, stocks, and services the equipment, and you are not locked into a multi-year term.',
+	},
+	{
+		question: 'Do you offer no contract vending in Dallas?',
+		answer:
+			'Yes. Texas Vending offers no-contract vending across Dallas and Dallas–Fort Worth. No long-term contract is required for vending machines, micro markets, AI smart coolers, or office coffee and water.',
+	},
+	{
+		question: 'Is no-contract vending free?',
+		answer:
+			'At qualifying locations, yes. There is no installation fee and no service fee at locations with at least 50 people in total foot traffic, counting employees and visitors. Coffee and water machine installation is free; coffee, tea, water, and supplies are billed.',
+	},
+	{
+		question: 'Why doesn’t Texas Vending require a long-term contract?',
+		answer:
+			'We would rather keep your business with good service than with a contract. Real-time monitoring, cashless machines, and a 24-hour response to reported issues are how we earn it.',
+	},
+	{
+		question: 'Can we switch to no-contract vending if we have a contract now?',
+		answer:
+			'Yes. Check your current agreement for its end date, auto-renewal window, notice, and removal rules, then tell us your timeline. We plan the install around the old vendor’s removal.',
+	},
+	{
+		question: 'Can we get a vending machine with no contract for a small Dallas business?',
+		answer:
+			'Free placement starts at 50 people in total foot traffic, and customers and visitors count toward that number. Gas stations, shops, and small offices often qualify. Tell us about your location and we will confirm.',
+	},
+];
+---
+
+<ServiceLayout
+	title="No-Contract Vending Service in DFW"
+	description="No-contract vending service in DFW: free vending machines, micro markets, and smart coolers for Dallas businesses with no long-term contract. 24-hour response."
+	h1="No-Contract Vending in DFW"
+	eyebrow="No-contract vending"
+	intro="Texas Vending offers no-contract vending service across Dallas–Fort Worth. We install, stock, and service vending machines, micro markets, and AI smart coolers with no long-term contract, no installation fee, and no service fee at qualifying locations. If the service isn’t right, you are not locked in."
+	heroImage={hero}
+	heroAlt="Snack and drink vending machines stocked side by side in a break room"
+	serviceType="No-contract vending service"
+	crumb="No-Contract Vending"
+	faqs={faqs}
+	related={{
+		heading: 'Related Pages',
+		items: [
+			{ name: 'Vending Machines', href: '/our-services/vending-machine/', summary: 'Snack, drink, and fresh food machines, installed and stocked at no cost to qualifying sites.' },
+			{ name: 'Micro Markets', href: '/our-services/micro-markets/', summary: 'A self-checkout store in your break room with fresh meals, snacks, and drinks.' },
+			{ name: 'AI Smart Coolers', href: '/our-services/ai-smart-cooler/', summary: 'Tap to unlock, take what you want, and get charged automatically.' },
+			{ name: 'Vending Contract Checklist', href: '/blog/vending-contract-checklist/', summary: 'What to check in any vending agreement before you sign.' },
+		],
+	}}
+	cta={{
+		heading: 'Get Vending With No Long-Term Contract',
+		text: 'Tell us about your location. We will walk your site and recommend the right setup. No installation fee, no service fee, and no long-term contract at qualifying sites.',
+	}}
+>
+	<MediaSection image={cardPay} alt="Person paying at a vending machine card reader" heading="What No-Contract Vending Means" eyebrow="Not locked in">
+		<p>
+			Many vending companies ask for a multi-year agreement before they place a machine. With Texas Vending, no
+			long-term contract is required. Our agreements are flexible, and we keep your business by doing the work well.
+		</p>
+		<p>
+			No contract doesn’t mean less service. At a qualifying location with at least 50 people in total foot traffic,
+			counting employees and visitors, you get:
+		</p>
+		<ul>
+			<li>Equipment, delivery, and setup with no installation fee</li>
+			<li>Stocking, cleaning, and repairs with no service fee</li>
+			<li>Cashless payment on every machine: cards, mobile wallets, and tap-to-pay</li>
+			<li>Real-time monitoring that tells us when a machine needs service</li>
+			<li>Local technicians who respond to reported issues within 24 hours, including after hours</li>
+		</ul>
+	</MediaSection>
+
+	<MediaSection image={selfCheckout} alt="Self-checkout kiosk in a micro market break room" heading="No Contract Vending in Dallas, for Every Setup" eyebrow="What you can get" reverse>
+		<p>No-contract terms apply across our services in Dallas and the rest of DFW:</p>
+		<ul>
+			<li><a href="/our-services/vending-machine/">Snack and drink vending machines</a> for offices, shop floors, and waiting areas</li>
+			<li><a href="/our-services/micro-markets/">Micro markets</a> with open shelves, fresh food, and self-checkout</li>
+			<li><a href="/our-services/ai-smart-cooler/">AI smart coolers</a>: tap to unlock, take what you want, and get charged automatically</li>
+			<li><a href="/our-services/healthy-vending/">Healthy vending</a> for offices and schools</li>
+			<li><a href="/our-services/coffee-water/">Office coffee and water</a>: machine installation is free; coffee, tea, water, and supplies are billed</li>
+		</ul>
+	</MediaSection>
+
+	<MidCTA />
+
+	<MediaSection image={technician} alt="Technician inspecting the inside of a vending machine" heading="Vending Machine With No Contract in Dallas: Why It Matters" eyebrow="Why it matters">
+		<p>A long-term vending contract can keep you stuck with a vendor that stopped showing up. Common problems:</p>
+		<ul>
+			<li><strong>Auto-renewal</strong> that rolls the term over unless you cancel inside a short window</li>
+			<li><strong>Exclusivity</strong> that blocks you from adding coffee or a smart cooler from someone else</li>
+			<li><strong>Removal terms</strong> that make it slow or costly to take the machines out</li>
+		</ul>
+		<p>
+			With no long-term contract, the vendor has to keep earning your business with full machines and fast repairs. Our
+			<a href="/blog/vending-contract-checklist/">vending contract checklist</a> explains what to look for in any agreement,
+			and <a href="/blog/is-free-vending-really-free/">is free vending really free?</a> covers what “free” should include.
+		</p>
+		<p>
+			Already have machines you like but not the service? We <a href="/our-services/vending-repair/">repair</a> vending
+			machines, smart coolers, and coffee machines, including machines another company supplied.
+		</p>
+	</MediaSection>
+</ServiceLayout>
