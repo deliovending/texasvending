@@ -718,7 +718,7 @@ export const cities: City[] = [
 		"county": "Tarrant County",
 		"highways": "US-377 along the west side, Keller Parkway (FM 1709), and Davis Boulevard (FM 1938), with SH-114 just to the north",
 		"about": [
-			"Keller is mostly residential, and city leaders describe it as nearly built out. Business sits in a few places: Old Town Keller on US-377, the Keller Town Center area around City Hall on Bear Creek Parkway, and the office and retail strips along Keller Parkway and Rufe Snow Drive. Keller ISD runs campuses across Keller and much of northeast Fort Worth.",
+			"Keller (ZIP code 76248) is mostly residential, and city leaders describe it as nearly built out. Business sits in a few places: Old Town Keller on US-377, the Keller Town Center area around City Hall on Bear Creek Parkway, and the office and retail strips along Keller Parkway and Rufe Snow Drive. Keller ISD runs campuses across Keller and much of northeast Fort Worth.",
 			"Most workplaces here are small: medical and professional offices, school campuses, restaurants, and shops. The city has said it wants more medical services and small business campuses. Placement is free at locations with at least 50 people in total foot traffic, and that count includes visitors, so a clinic or office with steady client traffic can qualify even with a small staff."
 		],
 		"businessAreas": [

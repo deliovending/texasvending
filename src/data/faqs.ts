@@ -32,7 +32,12 @@ export const homeFaqs = [
 	{
 		question: 'What types of businesses do you work with?',
 		answer:
-			'We work with offices, warehouses, factories, healthcare facilities, apartment communities, schools, and campuses.',
+			'We work with offices, small businesses, warehouses, factories, healthcare facilities, apartment communities, schools, and campuses.',
+	},
+	{
+		question: 'Do you offer vending services for small businesses?',
+		answer:
+			'Yes. Placement is free at locations with at least 50 people in total foot traffic, and customers and visitors count toward that number, so small offices, shops, and gas stations often qualify. A compact micro market or a single smart cooler fits a small space.',
 	},
 	{
 		question: 'How often are machines and markets restocked?',
@@ -60,6 +65,6 @@ export const homeFaqs = [
 	{
 		question: 'Which areas in Texas do you currently serve?',
 		answer:
-			'Texas Vending is a DFW vending company. We serve Dallas, Fort Worth, Arlington, Irving, Plano, Frisco, McKinney, and the surrounding North Texas cities.',
+			'Texas Vending is a DFW vending company providing vending in Texas across Dallas–Fort Worth and North Texas. We serve Dallas, Fort Worth, Arlington, Irving, Plano, Frisco, McKinney, Keller (76248), and the surrounding North Texas cities.',
 	},
 ];
