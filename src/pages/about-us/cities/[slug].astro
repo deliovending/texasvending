@@ -28,7 +28,7 @@ const areaName = city.towns ? `the ${city.name} Area` : city.name;
 const title =
 	keyword?.title ?? (city.towns ? `Vending Services in the ${city.name} Area` : `Vending Services in ${city.name}, TX`);
 // A guide changes the <title> only; the H1 keeps the vending heading
-const pageTitle = guide?.title ?? title;
+const pageTitle = city.seoTitle ?? guide?.title ?? title;
 const description =
 	keyword?.description ??
 	guide?.description ??

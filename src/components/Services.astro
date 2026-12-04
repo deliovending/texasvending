@@ -24,6 +24,8 @@ const services = [
 		label: 'Micro Markets',
 		href: '/our-services/micro-markets/',
 		text: 'Self-checkout open market vending with fresh meals, snacks, and drinks, open around the clock.',
+		// Same text with the keyword linked (owner request, 2026-12-04)
+		html: 'Self-checkout <a href="/our-services/micro-markets/" class="font-semibold text-brand hover:underline">open market vending</a> with fresh meals, snacks, and drinks, open around the clock.',
 		cta: 'Shop fresh',
 	},
 	{
@@ -87,7 +89,11 @@ const services = [
 						<div class="flex flex-1 flex-col items-start sm:items-center sm:p-8">
 							<p class="eyebrow !text-[0.7rem] !text-slate-500">{service.label}</p>
 							<h3 class="mt-2 text-xl sm:text-2xl">{service.name}</h3>
-							<p class="mt-3 hidden flex-1 text-slate-600 sm:block">{service.text}</p>
+							{service.html ? (
+								<p class="mt-3 hidden flex-1 text-slate-600 sm:block" set:html={service.html} />
+							) : (
+								<p class="mt-3 hidden flex-1 text-slate-600 sm:block">{service.text}</p>
+							)}
 							<a href={service.href} class="mt-1 font-semibold text-brand hover:underline sm:hidden" aria-label={`${service.cta}: ${service.label}`}>
 								{service.cta} →
 							</a>

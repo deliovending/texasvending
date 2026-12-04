@@ -49,6 +49,8 @@ export interface City {
 		/** Two photo file names in src/assets/cities/, for the equipment and switching sections */
 		photos: [string, string];
 	};
+	/** Optional <title> override when the page targets a specific search phrase; the H1 stays the same */
+	seoTitle?: string;
 	/** Local guide to the city's schools, health care, and major employers, shown below "Where We Serve" */
 	guide?: {
 		/** <title> override; the H1 stays "Vending Services in <city>, TX" */
@@ -714,6 +716,7 @@ export const cities: City[] = [
 	{
 		"slug": "keller",
 		"name": "Keller",
+		"seoTitle": "Vending Machine Company in Keller, TX 76248",
 		"region": "Fort Worth and Tarrant County",
 		"county": "Tarrant County",
 		"highways": "US-377 along the west side, Keller Parkway (FM 1709), and Davis Boulevard (FM 1938), with SH-114 just to the north",
