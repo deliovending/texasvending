@@ -137,6 +137,10 @@ export interface LiveIndustryUpdate extends IndustryUpdate {
 	key: IndustryKey;
 	short: string;
 	long: string;
+	/** True for two months after the refresh date; after that the date is hidden until the next refresh */
+	showDate: boolean;
+	/** <title> for the page: "(Updated <date>)" is added only while showDate is true */
+	pageTitle: string;
 }
 
 /** The page's refresh once its date has arrived in Dallas, otherwise null (the page renders as before). */
@@ -146,7 +150,20 @@ export function liveIndustryUpdate(key: IndustryKey): LiveIndustryUpdate | null 
 	if (!update || update.date > today) return null;
 	const date = new Date(`${update.date}T12:00:00Z`);
 	const format = (month: 'short' | 'long') => date.toLocaleDateString('en-US', { month, day: 'numeric', year: 'numeric', timeZone: 'UTC' });
-	return { ...update, key, short: format('short'), long: format('long') };
+	// Owner request (2026-12-04): once a refresh is two months old, drop the date from the title and page and keep
+	// the rest until the next refresh. The scheduled workflow rebuilds the site on that day so the change goes live.
+	const hideFrom = new Date(date);
+	hideFrom.setUTCMonth(hideFrom.getUTCMonth() + 2);
+	const showDate = today < hideFrom.toISOString().slice(0, 10);
+	const short = format('short');
+	return {
+		...update,
+		key,
+		short,
+		long: format('long'),
+		showDate,
+		pageTitle: showDate ? `${update.title} (Updated ${short})` : update.title,
+	};
 }
 
 /** Cities whose focus includes the industry first, then every other city we serve */

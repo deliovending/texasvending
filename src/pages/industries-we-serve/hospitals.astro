@@ -45,7 +45,7 @@ const update = liveIndustryUpdate('hospitals');
 ---
 
 <ServiceLayout
-	title={update ? `${update.title} (Updated ${update.short})` : 'Hospital Vending Services in DFW'}
+	title={update ? update.pageTitle : 'Hospital Vending Services in DFW'}
 	description="Free smart coolers, micro markets, and vending for Dallas–Fort Worth hospitals and medical facilities. Fresh food for staff and visitors at any hour."
 	h1="Hospital Vending Services in DFW"
 	eyebrow="Hospitals"

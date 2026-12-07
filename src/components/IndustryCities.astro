@@ -20,7 +20,9 @@ const sentence = (text: string) => text.charAt(0).toUpperCase() + text.slice(1).
 <section id="cities" class="py-16 md:py-20">
 	<div class="mx-auto max-w-6xl px-4">
 		<div class="mx-auto max-w-3xl text-center">
-			<p class="eyebrow">Updated <time datetime={update.date}>{update.long}</time></p>
+			<p class="eyebrow">
+				{update.showDate ? <>Updated <time datetime={update.date}>{update.long}</time></> : 'Cities we serve'}
+			</p>
 			<h2 class="mt-3 text-4xl uppercase md:text-5xl">{update.label} in Your DFW City</h2>
 			<p class="mt-4 text-lg text-slate-600">
 				Texas Vending serves {update.audience} across Dallas–Fort Worth and North Texas, where teams need {industryInfo[update.key].need}. The same equipment, 24-hour response, and service planned around your site reach every city below.

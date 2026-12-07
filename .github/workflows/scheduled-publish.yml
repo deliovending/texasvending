@@ -1,4 +1,4 @@
-# Publishes scheduled industry page refreshes. Industry pages keep their old version until their date in
+# Publishes scheduled industry page refreshes, and hides each refresh's date two months later. Industry pages keep their old version until their date in
 # src/data/industry-updates.ts. Each morning this checks for one dated today and, if there is one, asks
 # Vercel to rebuild the site and then submits the sitemap to IndexNow.
 #
@@ -28,6 +28,13 @@ jobs:
           today=$(TZ=America/Chicago date +%Y-%m-%d)
           pages=$(grep -l "date: '${today}'" src/data/industry-updates.ts || true)
           echo "Page updates dated ${today}: ${pages:-none}"
+          # A refresh's date leaves its page title two months later, so rebuild on that day too.
+          for d in $(grep -oE "date: '[0-9]{4}-[0-9]{2}-[0-9]{2}'" src/data/industry-updates.ts | grep -oE '[0-9-]{10}'); do
+            if [ "$(date -u -d "$d +2 months" +%Y-%m-%d)" = "$today" ]; then
+              echo "Refresh from ${d} is two months old today; hiding its date"
+              pages="${pages} ${d}"
+            fi
+          done
           if [ -n "$pages" ] || [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
             echo "deploy=true" >> "$GITHUB_OUTPUT"
           fi
