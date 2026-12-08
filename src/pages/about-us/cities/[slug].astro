@@ -141,7 +141,7 @@ const faqs = [
 			<>
 				<section id="local-guide" class="mx-auto max-w-3xl px-4 pt-12 text-center">
 					<p class="eyebrow">Local guide</p>
-					<h2 class="mt-3 text-4xl uppercase text-slate-900 md:text-5xl">{city.name} Schools, Hospitals, and Employers</h2>
+					<h2 class="mt-3 text-4xl uppercase text-slate-900 md:text-5xl">{guide.heading ?? `${city.name} Schools, Hospitals, and Employers`}</h2>
 					<p class="mt-5 text-lg text-slate-600">{guide.summary}</p>
 				</section>
 				{guide.sections.map((section, i) => {

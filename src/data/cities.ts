@@ -56,6 +56,8 @@ export interface City {
 		/** <title> override; the H1 stays "Vending Services in <city>, TX" */
 		title: string;
 		description: string;
+		/** Guide heading; defaults to "<city> Schools, Hospitals, and Employers" */
+		heading?: string;
 		/** Short summary that opens the guide */
 		summary: string;
 		sections: {
@@ -560,9 +562,11 @@ export const cities: City[] = [
 			}
 		],
 		"focus": [
-			"logistics",
-			"transportation",
+			"warehouses",
 			"datacenter",
+			"fitness",
+			"education",
+			"logistics",
 			"offices"
 		],
 		"nearby": [
@@ -590,8 +594,146 @@ export const cities: City[] = [
 			"https://irvingchamber.com/2024/10/30/qts-data-center-add-to-dallas-area-data-center-campus-bandwidth-costar/",
 			"https://hillwood.com/?p=1953",
 			"https://en.wikipedia.org/wiki/Texas_State_Highway_Loop_12",
-			"https://en.wikipedia.org/wiki/Downtown_Irving/Heritage_Crossing_station"
-		]
+			"https://en.wikipedia.org/wiki/Downtown_Irving/Heritage_Crossing_station",
+			"https://www.jll.com/en-us/newsroom/newly-completed-dallas-fort-worth-industrial-building",
+			"https://www.supplychaindive.com/news/dhl-ecommerce-texas-distribution-center/718462/",
+			"https://www.freightwaves.com/news/e-commerce-logistics-park-going-up-next-to-dfw-airport",
+			"https://baxtel.com/data-center/equinix-dallas-da9",
+			"https://ramblernewspapers.com/articles/1767/view/edged-us-adds-second-ai-data-center",
+			"https://dallasinnovates.com/virginia-based-powerhouse-to-build-1m%E2%80%91sf-data-center-campus-in-irving/",
+			"https://www.irvingweekly.com/s/3355/Georgia-Farrow-Recreation-Center-Reopens.php",
+			"https://www.cbsnews.com/texas/news/irving-spend-92m-aquatics-recreation-center-upgrades/",
+			"https://news.lifetime.life/2024-04-26-Life-Time-Opens-12th-Athletic-Country-Club-in-Dallas-Fort-Worth-with-Debut-of-Life-Time-Las-Colinas-Waitlist-Also-Open-for-Westlake-Location",
+			"https://www.visitdallas.com/directory/irving-soccer-complex/",
+			"https://schools.texastribune.org/districts/irving-isd/",
+			"https://udallas.edu/about/",
+			"https://www.dallascollege.edu/locations/north-lake/"
+		],
+		"keywordPage": {
+			"title": "Vending Service in Irving, TX",
+			"description": "Vending service in Irving, TX for warehouses, data centers, gyms, and schools: free vending machines, micro markets, and smart coolers. No long-term contract.",
+			"intro": "Texas Vending provides vending service in Irving, TX for the sites that run the longest hours: warehouses and distribution centers near DFW Airport, data centers, gyms and recreation centers, and schools and colleges. We install, stock, and service vending machines, micro markets, and AI smart coolers at no cost to Irving locations with at least 50 people in total foot traffic, counting employees and visitors. No installation fee, no service fee, and no long-term contract.",
+			"equipment": [
+				{
+					"name": "Snack and drink vending machines",
+					"href": "/our-services/vending-machine/",
+					"note": "a small footprint for warehouse break areas, security desks, and gym lobbies"
+				},
+				{
+					"name": "AI smart coolers",
+					"href": "/our-services/ai-smart-cooler/",
+					"note": "fresh meals, protein drinks, and snacks behind a tap-to-unlock door, open 24/7 for night shifts and data center crews"
+				},
+				{
+					"name": "Micro markets",
+					"href": "/our-services/micro-markets/",
+					"note": "a self-checkout store with open shelves and coolers for large distribution centers and campuses"
+				},
+				{
+					"name": "Healthy vending",
+					"href": "/our-services/healthy-vending/",
+					"note": "water, zero-sugar drinks, protein snacks, and fresh food for gyms, schools, and wellness programs"
+				},
+				{
+					"name": "Vending repair and moving",
+					"href": "/our-services/vending-repair/",
+					"note": "we fix and move machines across Irving, including machines another company supplied"
+				}
+			],
+			"switchReasons": [
+				{
+					"name": "Empty machines on night shift",
+					"note": "Real-time monitoring tells us when a machine needs service, and we restock around your shifts, docks, and badge rules."
+				},
+				{
+					"name": "Slow repairs",
+					"note": "Local technicians respond to reported issues within 24 hours, including after hours."
+				},
+				{
+					"name": "Cash-only machines",
+					"note": "Every machine takes cards, mobile wallets, and tap-to-pay."
+				},
+				{
+					"name": "Nothing healthy to buy",
+					"note": "We stock water, zero-sugar drinks, protein snacks, and fresh food next to the classics, and add products when there is enough demand."
+				},
+				{
+					"name": "A contract you can't leave",
+					"note": "No long-term contract is required."
+				}
+			],
+			"faqs": [
+				{
+					"question": "Do you provide warehouse vending in Irving, TX?",
+					"answer": "Yes. We place vending machines, smart coolers, and micro markets in Irving warehouses and distribution centers, including the industrial areas near DFW Airport, SH-161, and Freeport Parkway. Restocking is planned around your shifts and dock times."
+				},
+				{
+					"question": "Can you put vending in an Irving data center?",
+					"answer": "Yes. Data center teams work around the clock behind strict access rules, so we plan visits around your badge and escort requirements. Smart coolers and micro markets give 24/7 access to fresh food and drinks without anyone leaving the building."
+				},
+				{
+					"question": "Do you offer gym and fitness center vending in Irving?",
+					"answer": "Yes. Gyms and recreation centers get water, sports and protein drinks, protein bars, and zero-sugar options in a cashless machine or smart cooler. Members and visitors count toward the 50-person foot traffic minimum."
+				},
+				{
+					"question": "Do you place vending machines in Irving schools and colleges?",
+					"answer": "Yes. For K–12 machines students can use during the school day, we plan the product mix around federal Smart Snacks standards. College campuses and staff-only areas have more flexibility. Confirm the rules with your district or campus."
+				},
+				{
+					"question": "How do I get free vending machines in Irving?",
+					"answer": "Tell us about your location and foot traffic. We walk the site, confirm whether it qualifies, and recommend the right equipment. At a qualifying Irving location with at least 50 people in total foot traffic, the machines, delivery, setup, and service cost nothing."
+				}
+			],
+			"photos": [
+				"vending-row.jpeg",
+				"technician-vending.jpg"
+			]
+		},
+		"guide": {
+			"title": "Irving, TX Vending: Warehouses, Data Centers, Gyms & Schools",
+			"description": "Vending service in Irving, TX for warehouses, data centers, gyms, and schools: free vending machines, micro markets, and smart coolers. No long-term contract.",
+			"heading": "Irving Warehouses, Data Centers, Gyms, and Schools",
+			"summary": "Irving has more than Las Colinas offices. Distribution centers line the roads around DFW Airport, data centers are growing across the city, and gyms, recreation centers, schools, and colleges serve thousands of people every day. Each needs something different from a break room.",
+			"sections": [
+				{
+					"heading": "Warehouse Vending in Irving",
+					"eyebrow": "Warehouses and distribution",
+					"photo": "warehouse-worker-break.avif",
+					"paragraphs": [
+						"Irving's industrial base sits next to DFW Airport. Amazon completed a 219,000-square-foot last-mile facility on SH-161 in 2022, DHL eCommerce moved into a 220,000-square-foot Irving distribution center in 2024, and DFW Park 161 was planned for more than 2.4 million square feet of logistics space on airport land along the President George Bush Turnpike. More warehouses cluster along Freeport Parkway and Royal Lane."
+					],
+					"need": "Crews on early, late, and overnight shifts need food when the cafeteria is closed. Smart coolers and micro markets stay open 24/7, and we restock around dock schedules. See our <a href=\"/industries-we-serve/warehouses/\">warehouse vending</a> page."
+				},
+				{
+					"heading": "Data Center Vending in Irving",
+					"eyebrow": "Data centers",
+					"photo": "worker-cashless-cooler.webp",
+					"paragraphs": [
+						"Irving is one of the busiest data center markets in North Texas. QTS runs a large campus on Longhorn Drive, Equinix operates its DA9 site on East Grauwyler Road, Edged opened its DFW01 facility on North Wildwood Drive in 2025 and won city approval for a second building in 2026, and PowerHouse Data Centers announced a 50-acre campus in Las Colinas."
+					],
+					"need": "Technicians and security staff work around the clock behind badge and escort rules, often far from food. A smart cooler or micro market inside the secure area keeps meals and drinks on site. See <a href=\"/industries-we-serve/data-center/\">data center vending</a> and our guide to <a href=\"/blog/data-center-break-room/\">data center break rooms</a>."
+				},
+				{
+					"heading": "Gym and Fitness Center Vending in Irving",
+					"eyebrow": "Gyms and recreation",
+					"photo": "multi-door-cooler.jpeg",
+					"paragraphs": [
+						"Irving residents work out at city recreation centers such as Lee Park, Senter Park, Cimarron Park, and Georgia Farrow, which reopened in 2021 with a larger fitness room and a second gym. The city's recreation plan adds pools and a new multi-generational recreation and aquatics center at Mustang Park. Private clubs are growing too: Life Time opened its 110,000-square-foot Las Colinas club in 2024, and the Irving Soccer Complex has 13 youth fields."
+					],
+					"need": "Members want water, sports drinks, protein shakes, and bars right after a workout, paid with a tap. See <a href=\"/industries-we-serve/fitness/\">gym and fitness center vending</a>."
+				},
+				{
+					"heading": "School Vending Machines in Irving",
+					"eyebrow": "Schools and colleges",
+					"photo": "campus-micro-market.jpg",
+					"paragraphs": [
+						"Irving ISD serves most of the city, with about 29,000 students across 35 campuses, and Carrollton-Farmers Branch, Coppell, and Grapevine-Colleyville ISDs serve parts of Irving. The University of Dallas has more than 1,300 undergraduate and 500 graduate students, and Dallas College runs its North Lake Campus on MacArthur Boulevard and the Irving Center on Shady Grove Road."
+					],
+					"need": "K–12 machines students use during the school day follow federal Smart Snacks standards; read our <a href=\"/blog/smart-snacks-school-vending-texas/\">Smart Snacks guide for Texas schools</a>. Staff lounges and college campuses can carry fresh food and coffee. See <a href=\"/industries-we-serve/education/\">school vending</a> and <a href=\"/our-services/healthy-vending/\">healthy vending</a>."
+				}
+			],
+			"faqs": []
+		}
 	},
 	{
 		"slug": "las-colinas",
