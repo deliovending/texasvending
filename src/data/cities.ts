@@ -2111,8 +2111,8 @@ export const cities: City[] = [
 		],
 		"focus": [
 			"warehouses",
-			"logistics",
 			"manufacturing",
+			"logistics",
 			"offices"
 		],
 		"nearby": [
@@ -2141,8 +2141,122 @@ export const cities: City[] = [
 			"https://www.carrolltontxdevelopment.com/site-selectors/business-parks/industrial-parks",
 			"https://www.carrolltontxdevelopment.com/home/showpublisheddocument/33128/637781180668530000",
 			"https://www.commercialsearch.com/commercial-property/us/tx/carrollton/valwood-industrial-park-1270-champion-circle/",
-			"https://www.dart.org/about/news-and-events/newsreleases/newsrelease-detail/silver-line-launches-oct.-25--connecting-seven-cities-and-dfw-airport-with-modern--reliable-transit"
-		]
+			"https://www.dart.org/about/news-and-events/newsreleases/newsrelease-detail/silver-line-launches-oct.-25--connecting-seven-cities-and-dfw-airport-with-modern--reliable-transit",
+			"https://www.logisticsmgmt.com/article/dhl_opens_second_dallas_area_facility",
+			"https://dallasinnovates.com/saltbox-opens-its-second-co-warehousing-location-in-dfw-with-new-outpost-in-carrollton/",
+			"https://dallasinnovates.com/?p=164077",
+			"https://rebusinessonline.com/longpoint-realty-partners-breaks-ground-on-178000-sf-industrial-project-in-metro-dallas/",
+			"https://www.expansionsolutionsmagazine.com/aer-manufacturing-expands-carrollton-operations-with-new-warehouse/",
+			"https://www.westernextrusions.com/",
+			"https://dallasinnovates.com/data-center-cooling-co-liquidstack-opens-2nd-manufacturing-facility-in-north-texas/"
+		],
+		"keywordPage": {
+			"title": "Warehouse and Manufacturing Vending in Carrollton, TX",
+			"description": "Vending machines, smart coolers, and micro markets for Carrollton, TX warehouses and manufacturing plants along I-35E. Free placement, every shift, no contract.",
+			"intro": "Texas Vending puts vending machines, AI smart coolers, and micro markets in Carrollton warehouses, distribution centers, and manufacturing plants, from Valwood Industrial Park to the I-35E corridor. We plan service around your shifts, docks, and safety rules. Equipment, delivery, and setup are free at Carrollton locations with at least 50 people in total foot traffic, counting employees and visitors, and no long-term contract is required.",
+			"equipment": [
+				{
+					"name": "Snack and drink vending machines",
+					"href": "/our-services/vending-machine/",
+					"note": "a small footprint for shop-floor break areas, shipping offices, and guard shacks"
+				},
+				{
+					"name": "AI smart coolers",
+					"href": "/our-services/ai-smart-cooler/",
+					"note": "sandwiches, meals, and cold drinks behind a tap-to-unlock door, open 24/7 for second and third shift"
+				},
+				{
+					"name": "Micro markets",
+					"href": "/our-services/micro-markets/",
+					"note": "a self-checkout store for large distribution centers and plants with hundreds of people on site"
+				},
+				{
+					"name": "Office coffee and water",
+					"href": "/our-services/coffee-water/",
+					"note": "machine installation is free; coffee, tea, water, and supplies are billed"
+				},
+				{
+					"name": "Vending repair and moving",
+					"href": "/our-services/vending-repair/",
+					"note": "we fix and move machines across Carrollton, including machines another company supplied"
+				}
+			],
+			"switchReasons": [
+				{
+					"name": "Empty machines by second shift",
+					"note": "Real-time monitoring tells us when a machine needs service, so night crews are not left with empty slots."
+				},
+				{
+					"name": "Machines down for days",
+					"note": "Local technicians respond to reported issues within 24 hours, including after hours."
+				},
+				{
+					"name": "Cash-only machines",
+					"note": "Every machine takes cards, mobile wallets, and tap-to-pay."
+				},
+				{
+					"name": "Snacks, but no real food",
+					"note": "Smart coolers and micro markets add fresh sandwiches and meals for crews who cannot leave the site for lunch."
+				},
+				{
+					"name": "A contract you can't leave",
+					"note": "No long-term contract is required."
+				}
+			],
+			"faqs": [
+				{
+					"question": "Do you provide warehouse vending in Carrollton, TX?",
+					"answer": "Yes. We place vending machines, smart coolers, and micro markets in Carrollton warehouses and distribution centers, including Valwood Industrial Park, Frankford Trade Center, Trinity Mills, and the rest of the I-35E corridor. Restocking is planned around your shifts and dock times."
+				},
+				{
+					"question": "Do you place vending machines in Carrollton manufacturing plants?",
+					"answer": "Yes. We install equipment in break areas away from the production floor, follow your safety and badge rules on every visit, and stock food and drinks that hold crews through a long shift."
+				},
+				{
+					"question": "Can workers on night shift get real food, not just snacks?",
+					"answer": "Yes. AI smart coolers and micro markets are open 24/7 and can carry fresh sandwiches, meals, and protein snacks alongside chips, candy, and energy drinks."
+				},
+				{
+					"question": "Our machines came from another vendor. Can you service them?",
+					"answer": "Yes. Texas Vending repairs vending machines, smart coolers, and coffee machines no matter who supplied them, or we can replace them at a qualifying site."
+				},
+				{
+					"question": "How do I get free vending machines in Carrollton?",
+					"answer": "Tell us about your location and headcount. We walk the site, confirm whether it qualifies, and recommend the right equipment. At a qualifying Carrollton location with at least 50 people in total foot traffic, the machines, delivery, setup, and service cost nothing."
+				}
+			],
+			"photos": [
+				"workers-breakroom-vending.jpeg",
+				"technician-vending.jpg"
+			]
+		},
+		"guide": {
+			"title": "Carrollton, TX Vending for Warehouses & Manufacturing Plants",
+			"description": "Vending machines, smart coolers, and micro markets for Carrollton, TX warehouses and manufacturing plants along I-35E. Free placement, every shift, no contract.",
+			"heading": "Carrollton Warehouses and Manufacturing Plants",
+			"summary": "Carrollton's economy is built along I-35E: industrial parks full of distribution centers, and manufacturing plants that run around the clock. Both need break rooms that keep up with shift work.",
+			"sections": [
+				{
+					"heading": "Warehouse Vending Along I-35E",
+					"eyebrow": "Distribution and warehouses",
+					"photo": "warehouse-cafeteria.avif",
+					"paragraphs": [
+						"Carrollton's warehouses fill the industrial parks along I-35E: Valwood Industrial Park northwest of I-635, Frankford Trade Center with its Foreign Trade Zone, and Trinity Mills. DHL Express opened a 50,000-square-foot facility in Carrollton with about 70 staff, Saltbox runs a 128,000-square-foot co-warehousing site on Randolph Street, Swiss American added a 131,760-square-foot distribution building, and the Point 35/190 project broke ground on 178,000 square feet of industrial space at I-35E and the George Bush Turnpike."
+					],
+					"need": "Dock crews, pickers, and drivers work early, late, and weekend shifts with short breaks. A smart cooler or micro market near the dock gives them food without leaving the site. See our <a href=\"/industries-we-serve/warehouses/\">warehouse vending</a> and <a href=\"/industries-we-serve/logistics/\">logistics vending</a> pages."
+				},
+				{
+					"heading": "Manufacturing Plant Vending in Carrollton",
+					"eyebrow": "Manufacturing",
+					"photo": "plant-workers-lunch.avif",
+					"paragraphs": [
+						"Carrollton is home to large manufacturing plants. AER Manufacturing builds remanufactured engines at its Carrollton headquarters, with more than 1,000 employees, nearly 700,000 square feet, and a new 155,000-square-foot warehouse planned. Western Extrusions makes aluminum extrusions on Sandy Lake Road, LiquidStack, headquartered in Carrollton, builds liquid cooling systems for data centers, and Swiss American makes over-the-counter skin, sun, and wound care products."
+					],
+					"need": "Plant crews need food that fits a 30-minute break, kept in break areas away from the production floor, and service visits that follow your safety rules. See <a href=\"/industries-we-serve/manufacturing-facilities/\">manufacturing vending</a> and our guide to <a href=\"/blog/manufacturing-plant-vending/\">manufacturing plant vending in North Texas</a>."
+				}
+			],
+			"faqs": []
+		}
 	},
 	{
 		"slug": "southlake",
