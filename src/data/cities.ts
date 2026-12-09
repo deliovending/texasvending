@@ -1595,8 +1595,122 @@ export const cities: City[] = [
 			"https://dallasinnovates.com/a-global-influencer-of-technology-and-innovation-richardson-opens-hq-for-its-innovation-quarter/",
 			"https://communityimpact.com/richardson/development/richardson-iqhq-to-support-citys-continued-tech-growth/",
 			"https://communityimpact.com/richardson/development/cityline-campus-in-richardson-sold-to-real-estate-firm/",
-			"https://r-o.com/projects/healthcare/hospitals/methodist-richardson-medical-center-bush-renner/"
-		]
+			"https://r-o.com/projects/healthcare/hospitals/methodist-richardson-medical-center-bush-renner/",
+			"https://www.utdallas.edu/about-us/fast-facts",
+			"https://www.corgan.com/news-insights/2024/state-farm-still-believes-in-cityline"
+		],
+		"keywordPage": {
+			"title": "Office Vending in Richardson, TX",
+			"description": "Office vending in Richardson, TX for the Telecom Corridor, CityLine, and UT Dallas: free smart coolers, micro markets, and coffee. No long-term contract.",
+			"intro": "Texas Vending provides office vending in Richardson, TX, from tech and research offices in the Telecom Corridor and the Richardson Innovation Quarter to the corporate towers at CityLine and the UT Dallas campus. We install, stock, and service AI smart coolers, micro markets, vending machines, and coffee at no cost to Richardson locations with at least 50 people in total foot traffic, counting employees and visitors. No installation fee, no service fee, and no long-term contract.",
+			"equipment": [
+				{
+					"name": "AI smart coolers",
+					"href": "/our-services/ai-smart-cooler/",
+					"note": "salads, sandwiches, and meals behind a tap-to-unlock door, for teams that eat at their desks"
+				},
+				{
+					"name": "Micro markets",
+					"href": "/our-services/micro-markets/",
+					"note": "a self-checkout store with open shelves and coolers for large office floors and campus buildings"
+				},
+				{
+					"name": "Office coffee and water",
+					"href": "/our-services/coffee-water/",
+					"note": "machine installation is free; coffee, tea, water, and supplies are billed"
+				},
+				{
+					"name": "Snack and drink vending machines",
+					"href": "/our-services/vending-machine/",
+					"note": "a small footprint for lobbies, labs, and study areas"
+				},
+				{
+					"name": "Healthy vending",
+					"href": "/our-services/healthy-vending/",
+					"note": "water, zero-sugar drinks, protein snacks, and fresh food for wellness programs"
+				}
+			],
+			"switchReasons": [
+				{
+					"name": "Same snacks every week",
+					"note": "We add specific products and brands when there is enough demand, and rotate the mix based on what sells."
+				},
+				{
+					"name": "No real lunch on site",
+					"note": "Smart coolers and micro markets carry fresh sandwiches, salads, and meals, so people do not have to leave the building."
+				},
+				{
+					"name": "Slow repairs",
+					"note": "Local technicians respond to reported issues within 24 hours, including after hours."
+				},
+				{
+					"name": "Cash-only machines",
+					"note": "Every machine takes cards, mobile wallets, and tap-to-pay."
+				},
+				{
+					"name": "A contract you can't leave",
+					"note": "No long-term contract is required."
+				}
+			],
+			"faqs": [
+				{
+					"question": "Do you provide office vending in Richardson, TX?",
+					"answer": "Yes. We place smart coolers, micro markets, vending machines, and coffee service in Richardson offices, including the Telecom Corridor, the Richardson Innovation Quarter, CityLine, and Galatyn Park. We plan restocking around your floor access and building rules."
+				},
+				{
+					"question": "Can a smart cooler work in a multi-tenant office tower?",
+					"answer": "Yes. A smart cooler needs a standard outlet and a small footprint. Employees tap a card or phone to unlock it and are charged only for what they take, so it works on a shared floor or in a tenant break room."
+				},
+				{
+					"question": "Do you place vending on the UT Dallas campus or near it?",
+					"answer": "We place equipment in qualifying buildings with at least 50 people in total foot traffic, such as offices, research space, and student housing near campus. On-campus locations follow the university's own vendor rules, so confirm with the department that manages the building."
+				},
+				{
+					"question": "How do I get free office vending in Richardson?",
+					"answer": "Tell us about your location and headcount. We walk the site, confirm whether it qualifies, and recommend the right equipment. At a qualifying Richardson location with at least 50 people in total foot traffic, the equipment, delivery, setup, and service cost nothing."
+				}
+			],
+			"photos": [
+				"office-breakroom-coolers.png",
+				"smart-cooler-breakroom.jpeg"
+			]
+		},
+		"guide": {
+			"title": "Richardson, TX Office Vending: Telecom Corridor, CityLine & UTD",
+			"description": "Office vending in Richardson, TX for the Telecom Corridor, CityLine, and UT Dallas: free smart coolers, micro markets, and coffee. No long-term contract.",
+			"heading": "Richardson Offices, CityLine, and UT Dallas",
+			"summary": "Richardson's workday runs through three places: tech and research offices in the Telecom Corridor, the corporate towers at CityLine, and the UT Dallas campus. Each one needs a break room that fits how people work there.",
+			"sections": [
+				{
+					"heading": "Office Vending in the Telecom Corridor",
+					"eyebrow": "Telecom Corridor and the IQ",
+					"photo": "office-campus.jpeg",
+					"paragraphs": [
+						"The Telecom Corridor runs along US-75 through Richardson. Part of it became the Richardson Innovation Quarter (the IQ) in 2019, where Ericsson, Siemens, and id Software operate, and the city opened the 27,500-square-foot IQ Headquarters with UT Dallas in 2022. Blue Cross and Blue Shield of Texas, Lennox International, RealPage, and Fossil Group also have headquarters in Richardson."
+					],
+					"need": "Engineers, analysts, and researchers often eat at their desks. A smart cooler or micro market on the floor gives them a real lunch in a few steps. See our <a href=\"/industries-we-serve/corporate-offices/\">corporate office vending</a> page and our guide to <a href=\"/blog/office-building-vending/\">office building vending</a>."
+				},
+				{
+					"heading": "Break Room Vending at CityLine",
+					"eyebrow": "CityLine",
+					"photo": "office-lounge.png",
+					"paragraphs": [
+						"CityLine is a 186-acre mixed-use campus at US-75 and the President George Bush Turnpike, with its own DART station. State Farm occupies four towers there, and more than 11,000 State Farm employees work in the CityLine buildings."
+					],
+					"need": "Big office floors need more than one machine. A micro market with fresh food, coffee, and drinks handles the lunch rush and keeps people on site. Read how to plan a <a href=\"/blog/return-to-office-break-room/\">return-to-office break room</a>, or compare <a href=\"/our-services/micro-markets/\">micro markets</a> and <a href=\"/our-services/coffee-water/\">office coffee</a>."
+				},
+				{
+					"heading": "Vending Near UT Dallas",
+					"eyebrow": "UT Dallas",
+					"photo": "campus-micro-market.jpg",
+					"paragraphs": [
+						"UT Dallas had 30,139 students enrolled in fall 2025 and is one of Richardson's largest employers. The DART Silver Line now stops at the campus, and the university's research partnerships reach into the IQ."
+					],
+					"need": "Students, researchers, and staff keep long and uneven hours. Cashless machines and smart coolers open 24/7 fit study areas, labs, and housing near campus. See <a href=\"/industries-we-serve/education/\">school and campus vending</a>."
+				}
+			],
+			"faqs": []
+		}
 	},
 	{
 		"slug": "prosper",
