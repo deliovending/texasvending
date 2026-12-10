@@ -2552,7 +2552,7 @@ export const cities: City[] = [
 			"north-dallas"
 		],
 		"photos": [
-			"plant-manager-vending.png",
+			"warehouse-supervisors-clipboard.webp",
 			"stocking-fresh-food.jpg",
 			"micro-market-breakroom.jpeg",
 			"smart-cooler-phone.jpg",
@@ -2732,7 +2732,7 @@ export const cities: City[] = [
 			"fort-worth"
 		],
 		"photos": [
-			"warehouse-worker-break.avif",
+			"warehouse-smart-vending.webp",
 			"plant-manager-vending.png",
 			"warehouse-cafeteria.avif",
 			"smart-cooler-fresh-food.jpeg",
@@ -2839,7 +2839,7 @@ export const cities: City[] = [
 				{
 					"heading": "Warehouse Vending in Grand Prairie",
 					"eyebrow": "Warehouses and distribution",
-					"photo": "distribution-breakroom.jpeg",
+					"photo": "industrial-yard-supervisors.webp",
 					"paragraphs": [
 						"Much of the Great Southwest Industrial District, the largest industrial park in North Texas, lies in Grand Prairie. Cutter & Buck scheduled its Dallas Fulfillment Center on Red Hawk Drive to open in October 2026 with more than 150 jobs, Averitt Express runs a 400,000-square-foot distribution and fulfillment center in the city, and Reyes Beverage Group and Arnold Transportation Services each employ hundreds of people here."
 					],
@@ -3234,6 +3234,9 @@ export const cityPhotoAlt: Record<string, string> = {
 	'campus-micro-market.jpg': 'Campus micro market with drink coolers, snack shelves, and a self-checkout kiosk',
 	'waiting-area-vending.png': 'Spacious seating area with vending machines along the wall',
 	'plant-workers-lunch.avif': 'Two workers in hard hats and a safety vest eating lunch on a job site',
+	'warehouse-smart-vending.webp': 'Warehouse workers in safety vests packing boxes on a conveyor near a 24-hour smart vending machine',
+	'warehouse-supervisors-clipboard.webp': 'Two warehouse supervisors in hard hats and safety vests, one holding a clipboard, near a forklift',
+	'industrial-yard-supervisors.webp': 'Two supervisors in hard hats and safety vests reviewing plans in an industrial yard',
 	'warehouse-cafeteria.avif': 'Warehouse cafeteria with workers at tables and colorful chairs',
 	'distribution-breakroom.jpeg': 'Large break room with bar tables, stools, and glass-door coolers',
 	'warehouse-worker-break.avif': 'Warehouse worker in a safety vest resting between shelves of boxes',
