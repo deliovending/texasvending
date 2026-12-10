@@ -1674,7 +1674,7 @@ export const cities: City[] = [
 			],
 			"photos": [
 				"office-breakroom-coolers.png",
-				"smart-cooler-breakroom.jpeg"
+				"lounge-smart-coolers.png"
 			]
 		},
 		"guide": {
@@ -1686,7 +1686,7 @@ export const cities: City[] = [
 				{
 					"heading": "Office Vending in the Telecom Corridor",
 					"eyebrow": "Telecom Corridor and the IQ",
-					"photo": "office-campus.jpeg",
+					"photo": "office-lounge-vending.png",
 					"paragraphs": [
 						"The Telecom Corridor runs along US-75 through Richardson. Part of it became the Richardson Innovation Quarter (the IQ) in 2019, where Ericsson, Siemens, and id Software operate, and the city opened the 27,500-square-foot IQ Headquarters with UT Dallas in 2022. Blue Cross and Blue Shield of Texas, Lennox International, RealPage, and Fossil Group also have headquarters in Richardson."
 					],
@@ -2243,7 +2243,7 @@ export const cities: City[] = [
 			"distribution-breakroom.jpeg",
 			"plant-manager-vending.png",
 			"smart-cooler-breakroom.jpeg",
-			"workers-lunch.avif",
+			"team-lunch.jpg",
 			"drink-coolers-kiosk.jpeg",
 			"employee-cafeteria.png"
 		],
@@ -2551,11 +2551,11 @@ export const cities: City[] = [
 		],
 		"photos": [
 			"warehouse-worker-break.avif",
-			"plant-workers-lunch.avif",
-			"distribution-breakroom.jpeg",
+			"plant-manager-vending.png",
+			"warehouse-cafeteria.avif",
 			"smart-cooler-fresh-food.jpeg",
 			"full-line-vending.jpeg",
-			"technician-vending.jpg"
+			"stocking-fresh-food.jpg"
 		],
 		"faq": {
 			"question": "Our plant runs three shifts. Can night crews get real food?",
@@ -2944,7 +2944,7 @@ export const cities: City[] = [
 				{
 					"heading": "Major Employers in Royse City",
 					"eyebrow": "Employers",
-					"photo": "plant-workers-lunch.avif",
+					"photo": "warehouse-cafeteria.avif",
 					"paragraphs": [
 						"The Royse City Community Development Corporation lists these among the city's major employers:"
 					],
