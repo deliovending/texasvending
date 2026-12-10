@@ -415,7 +415,8 @@ export const cities: City[] = [
 			"euless",
 			"bedford",
 			"hurst",
-			"irving"
+			"irving",
+			"grand-prairie"
 		],
 		"photos": [
 			"plant-manager-vending.png",
@@ -574,7 +575,8 @@ export const cities: City[] = [
 			"coppell",
 			"euless",
 			"farmers-branch",
-			"dallas"
+			"dallas",
+			"grand-prairie"
 		],
 		"photos": [
 			"lobby-smart-vending.jpg",
@@ -2505,6 +2507,185 @@ export const cities: City[] = [
 		]
 	},
 	{
+		"slug": "grand-prairie",
+		"name": "Grand Prairie",
+		"region": "Dallas and Central",
+		"county": "Dallas, Tarrant, and Ellis Counties",
+		"highways": "I-20, I-30, SH-360, and SH-161 (the President George Bush Turnpike)",
+		"about": [
+			"Grand Prairie sits between Dallas and Fort Worth, mostly in Dallas County with parts in Tarrant and Ellis Counties. With a 2026 population of 215,210, it is one of the largest cities in Texas. Lockheed Martin Missiles and Fire Control has its headquarters here and is the city's largest employer, followed by Grand Prairie ISD, Poly-America, Flex-N-Gate, and Lear Seating.",
+			"Much of the Great Southwest Industrial District, about 80 million square feet of industrial space, lies in Grand Prairie, and distribution centers line I-20, I-30, and SH-161. Plants, warehouses, and aerospace sites run long shifts, often around the clock. Break rooms here need food that works at 3 a.m., not just at noon."
+		],
+		"businessAreas": [
+			{
+				"name": "Great Southwest Industrial District",
+				"note": "about 80 million square feet of warehouse, manufacturing, and office space shared with Arlington"
+			},
+			{
+				"name": "Lockheed Martin Missiles and Fire Control",
+				"note": "headquarters campus and the city's largest employer"
+			},
+			{
+				"name": "I-20 and SH-161 corridor",
+				"note": "distribution and fulfillment centers in south and west Grand Prairie"
+			},
+			{
+				"name": "Lone Star Park and Epic Central",
+				"note": "horse racing, Epic Waters indoor waterpark, and event venues"
+			}
+		],
+		"focus": [
+			"warehouses",
+			"manufacturing",
+			"logistics",
+			"hospitality",
+			"education",
+			"offices"
+		],
+		"nearby": [
+			"arlington",
+			"irving",
+			"dallas",
+			"desoto",
+			"fort-worth"
+		],
+		"photos": [
+			"warehouse-worker-break.avif",
+			"plant-workers-lunch.avif",
+			"distribution-breakroom.jpeg",
+			"smart-cooler-fresh-food.jpeg",
+			"full-line-vending.jpeg",
+			"technician-vending.jpg"
+		],
+		"faq": {
+			"question": "Our plant runs three shifts. Can night crews get real food?",
+			"answer": "Yes. Smart coolers and micro markets are open 24/7 and can carry sandwiches, meals, and protein snacks. Real-time monitoring tells us when stock runs low, so the night shift is not left with empty slots."
+		},
+		"sources": [
+			"https://en.wikipedia.org/wiki/Grand_Prairie,_Texas",
+			"https://www.gptx.org/About-Grand-Prairie",
+			"https://en.wikipedia.org/wiki/Great_Southwest_Industrial_District",
+			"https://www.gptx.org/Newsroom/Cutter-and-Buck-Fulfillment-Center-Bringing-150-Jobs-to-Grand-Prairie",
+			"https://www.freightwaves.com/news/averitt-express-opens-dallas-area-distribution-center"
+		],
+		"keywordPage": {
+			"title": "Warehouse and Factory Vending in Grand Prairie, TX",
+			"description": "Vending machines, smart coolers, and micro markets for Grand Prairie, TX warehouses, plants, and aerospace sites. Free placement, every shift, no contract.",
+			"intro": "Texas Vending puts vending machines, AI smart coolers, and micro markets in Grand Prairie warehouses, distribution centers, manufacturing plants, and aerospace sites, from the Great Southwest Industrial District to the I-20 corridor. We plan service around your shifts, docks, and security rules. Equipment, delivery, and setup are free at Grand Prairie locations with at least 50 people in total foot traffic, counting employees and visitors, and no long-term contract is required.",
+			"equipment": [
+				{
+					"name": "Snack and drink vending machines",
+					"href": "/our-services/vending-machine/",
+					"note": "a small footprint for shop-floor break areas, shipping offices, and guard shacks"
+				},
+				{
+					"name": "AI smart coolers",
+					"href": "/our-services/ai-smart-cooler/",
+					"note": "sandwiches, meals, and cold drinks behind a tap-to-unlock door, open 24/7 for second and third shift"
+				},
+				{
+					"name": "Micro markets",
+					"href": "/our-services/micro-markets/",
+					"note": "a self-checkout store for plants and distribution centers with hundreds of people on site"
+				},
+				{
+					"name": "Office coffee and water",
+					"href": "/our-services/coffee-water/",
+					"note": "machine installation is free; coffee, tea, water, and supplies are billed"
+				},
+				{
+					"name": "Vending repair and moving",
+					"href": "/our-services/vending-repair/",
+					"note": "we fix and move machines across Grand Prairie, including machines another company supplied"
+				}
+			],
+			"switchReasons": [
+				{
+					"name": "Empty machines by third shift",
+					"note": "Real-time monitoring tells us when a machine needs service, so night crews are not left with empty slots."
+				},
+				{
+					"name": "Machines down for days",
+					"note": "Local technicians respond to reported issues within 24 hours, including after hours."
+				},
+				{
+					"name": "Cash-only machines",
+					"note": "Every machine takes cards, mobile wallets, and tap-to-pay."
+				},
+				{
+					"name": "Snacks, but no real food",
+					"note": "Smart coolers and micro markets add fresh sandwiches and meals for crews who cannot leave the site for lunch."
+				},
+				{
+					"name": "A contract you can't leave",
+					"note": "No long-term contract is required."
+				}
+			],
+			"faqs": [
+				{
+					"question": "Do you provide warehouse vending in Grand Prairie, TX?",
+					"answer": "Yes. We place vending machines, smart coolers, and micro markets in Grand Prairie warehouses and distribution centers, including the Great Southwest Industrial District and the I-20 and SH-161 corridors. Restocking is planned around your shifts and dock times."
+				},
+				{
+					"question": "Do you place vending machines in Grand Prairie manufacturing plants?",
+					"answer": "Yes. We install equipment in break areas away from the production floor, follow your safety rules on every visit, and stock food and drinks that hold crews through a long shift."
+				},
+				{
+					"question": "Can you service a secure aerospace or defense site?",
+					"answer": "Yes. We plan visits around your badge, escort, and access rules, and smart coolers and micro markets keep food and drinks inside the secure area so people do not have to leave."
+				},
+				{
+					"question": "Our machines came from another vendor. Can you service them?",
+					"answer": "Yes. Texas Vending repairs vending machines, smart coolers, and coffee machines no matter who supplied them, or we can replace them at a qualifying site."
+				},
+				{
+					"question": "How do I get free vending machines in Grand Prairie?",
+					"answer": "Tell us about your location and headcount. We walk the site, confirm whether it qualifies, and recommend the right equipment. At a qualifying Grand Prairie location with at least 50 people in total foot traffic, the machines, delivery, setup, and service cost nothing."
+				}
+			],
+			"photos": [
+				"workers-breakroom-vending.jpeg",
+				"technician-vending.jpg"
+			]
+		},
+		"guide": {
+			"title": "Grand Prairie, TX Vending for Warehouses, Plants & Aerospace",
+			"description": "Vending machines, smart coolers, and micro markets for Grand Prairie, TX warehouses, plants, and aerospace sites. Free placement, every shift, no contract.",
+			"heading": "Grand Prairie Warehouses, Plants, and Aerospace Sites",
+			"summary": "Grand Prairie's biggest workplaces are industrial: distribution centers in the Great Southwest Industrial District and along I-20, manufacturing plants, and aerospace and defense sites. Most run more than one shift.",
+			"sections": [
+				{
+					"heading": "Warehouse Vending in Grand Prairie",
+					"eyebrow": "Warehouses and distribution",
+					"photo": "distribution-breakroom.jpeg",
+					"paragraphs": [
+						"Much of the Great Southwest Industrial District, the largest industrial park in North Texas, lies in Grand Prairie. Cutter & Buck scheduled its Dallas Fulfillment Center on Red Hawk Drive to open in October 2026 with more than 150 jobs, Averitt Express runs a 400,000-square-foot distribution and fulfillment center in the city, and Reyes Beverage Group and Arnold Transportation Services each employ hundreds of people here."
+					],
+					"need": "Dock crews, pickers, and drivers work early, late, and weekend shifts with short breaks. A smart cooler or micro market near the dock gives them food without leaving the site. See our <a href=\"/industries-we-serve/warehouses/\">warehouse vending</a> and <a href=\"/industries-we-serve/logistics/\">logistics vending</a> pages."
+				},
+				{
+					"heading": "Manufacturing Plant Vending in Grand Prairie",
+					"eyebrow": "Manufacturing",
+					"photo": "plant-workers-lunch.avif",
+					"paragraphs": [
+						"Grand Prairie's large plants make plastics, auto parts, and building materials. Poly-America employs about 2,825 people making plastic film and sheet, Flex-N-Gate about 1,200 making auto accessories, Lear Seating about 1,100 making automotive seating, and Rinker Materials about 950 making concrete pipe and precast products."
+					],
+					"need": "Plant crews need food that fits a 30-minute break, kept in break areas away from the production floor, and service visits that follow your safety rules. See <a href=\"/industries-we-serve/manufacturing-facilities/\">manufacturing vending</a> and our guide to <a href=\"/blog/manufacturing-plant-vending/\">manufacturing plant vending in North Texas</a>."
+				},
+				{
+					"heading": "Aerospace and Defense Vending in Grand Prairie",
+					"eyebrow": "Aerospace and defense",
+					"photo": "worker-cashless-cooler.webp",
+					"paragraphs": [
+						"Grand Prairie has built aircraft since World War II. Today Lockheed Martin Missiles and Fire Control has its headquarters here, with about 7,500 jobs, Bell Textron employs about 700 people in helicopter manufacturing, and Airbus Helicopters, Inc., the U.S. subsidiary of Airbus Helicopters, is headquartered in the city."
+					],
+					"need": "Engineers, technicians, and production staff work behind badge and escort rules, often far from food. A smart cooler or micro market inside the secure area keeps meals on site, and our <a href=\"/blog/night-shift-break-room-food/\">night shift break room guide</a> covers what crews eat after dark."
+				}
+			],
+			"faqs": []
+		}
+	},
+	{
 		"slug": "desoto",
 		"name": "DeSoto",
 		"region": "South Dallas and Ellis County",
@@ -2546,7 +2727,8 @@ export const cities: City[] = [
 			"dallas",
 			"waxahachie",
 			"kaufman",
-			"arlington"
+			"arlington",
+			"grand-prairie"
 		],
 		"towns": [
 			{
