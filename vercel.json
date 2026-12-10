@@ -26,7 +26,7 @@
 		{ "source": "/industries-we-serve/irving{/}?", "destination": "/about-us/cities/irving/", "statusCode": 301 },
 
 		{ "source": "/about-us/cities/denton{/}?", "destination": "/about-us/cities/", "statusCode": 301 },
-		{ "source": "/about-us/cities/garland-vending{/}?", "destination": "/about-us/cities/rowlett/", "statusCode": 301 },
+		{ "source": "/about-us/cities/garland-vending{/}?", "destination": "/about-us/cities/garland/", "statusCode": 301 },
 		{ "source": "/about-us/cities/grand-prairie-vending{/}?", "destination": "/about-us/cities/grand-prairie/", "statusCode": 301 },
 		{ "source": "/about-us/cities/lewisville-vending{/}?", "destination": "/about-us/cities/lewisville/", "statusCode": 301 },
 		{ "source": "/about-us/cities/mesquite-vending{/}?", "destination": "/about-us/cities/dallas/", "statusCode": 301 },

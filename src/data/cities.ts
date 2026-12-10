@@ -1156,7 +1156,8 @@ export const cities: City[] = [
 			"richardson",
 			"royse-city",
 			"forney",
-			"dallas"
+			"dallas",
+			"garland"
 		],
 		"photos": [
 			"full-line-vending.jpeg",
@@ -1386,7 +1387,8 @@ export const cities: City[] = [
 			"allen",
 			"rowlett",
 			"mckinney",
-			"richardson"
+			"richardson",
+			"garland"
 		],
 		"photos": [
 			"employee-cafeteria.png",
@@ -1578,7 +1580,8 @@ export const cities: City[] = [
 			"addison",
 			"dallas",
 			"allen",
-			"wylie"
+			"wylie",
+			"garland"
 		],
 		"photos": [
 			"office-smart-fridge.webp",
@@ -2505,6 +2508,185 @@ export const cities: City[] = [
 			"https://www.crexi.com/properties/904879/texas-glade-parks-multi-tenant-building",
 			"https://www.crexi.com/properties/2558505/texas-545-ac-frontage-on-industrial-boulevard---euless-tx"
 		]
+	},
+	{
+		"slug": "garland",
+		"name": "Garland",
+		"region": "East of Dallas",
+		"county": "Dallas County, with parts in Collin and Rockwall Counties",
+		"highways": "I-30, I-635, the President George Bush Turnpike, SH-66, and SH-78",
+		"about": [
+			"Garland sits northeast of Dallas and had 246,018 residents in 2020. It has a long manufacturing history: Kraft Heinz runs a 266,000-square-foot food plant here, Resistol makes premium hats in the city, and Epiroc builds drill rigs and opened a Surface Mining Automation Center in Garland in 2024. Garland ISD, which also serves parts of Rowlett and Sachse, is one of the city's largest employers.",
+			"In May 2026, Maverick Power announced new manufacturing facilities in the Garland and Dallas areas, adding more than 1 million square feet and an expected 2,000 jobs across North Texas. Plants and warehouses here run more than one shift, so break rooms need food that is there at 6 a.m. and 2 a.m., not only at lunch."
+		],
+		"businessAreas": [
+			{
+				"name": "Kraft Heinz Garland plant",
+				"note": "266,000-square-foot plant making Lunchables, Oscar Mayer, and Kraft products"
+			},
+			{
+				"name": "Epiroc Garland",
+				"note": "drill rig manufacturing and the Surface Mining Automation Center on North First Street"
+			},
+			{
+				"name": "I-635 and I-30 industrial areas",
+				"note": "warehouses and plants with quick access to Dallas and the Bush Turnpike"
+			},
+			{
+				"name": "Firewheel Town Center",
+				"note": "outdoor shopping center that opened in 2005"
+			}
+		],
+		"focus": [
+			"manufacturing",
+			"warehouses",
+			"logistics",
+			"education",
+			"offices"
+		],
+		"nearby": [
+			"rowlett",
+			"richardson",
+			"dallas",
+			"wylie",
+			"north-dallas"
+		],
+		"photos": [
+			"plant-manager-vending.png",
+			"stocking-fresh-food.jpg",
+			"micro-market-breakroom.jpeg",
+			"smart-cooler-phone.jpg",
+			"vending-row.jpeg",
+			"phone-pay-vending.jpg"
+		],
+		"faq": {
+			"question": "Our plant runs three shifts. Can night crews get real food?",
+			"answer": "Yes. Smart coolers and micro markets are open 24/7 and can carry sandwiches, meals, and protein snacks. Real-time monitoring tells us when stock runs low, so the night shift is not left with empty slots."
+		},
+		"sources": [
+			"https://en.wikipedia.org/wiki/Garland,_Texas",
+			"https://en.wikipedia.org/wiki/Garland_Independent_School_District",
+			"https://www.foodbusinessnews.net/articles/15123-kraft-heinz-investing-25-million-in-facility-expansion",
+			"https://www.epiroc.com/de-ch/newsroom/2024/surface-mining-automation-center-inaugurated-in-garland-texas",
+			"https://www.atlascopco.com/en-pk/mrba/customer-stories/stories---mrs/as-good-as-new-meeting-market-demands-for-remanufacturing",
+			"https://maverickpwr.com/maverick-power-continues-growth-with-more-than-1-million-square-feet-of-new-manufacturing-space/"
+		],
+		"keywordPage": {
+			"title": "Manufacturing and Warehouse Vending in Garland, TX",
+			"description": "Vending machines, smart coolers, and micro markets for Garland, TX manufacturing plants and warehouses. Free placement, every shift, no long-term contract.",
+			"intro": "Texas Vending puts vending machines, AI smart coolers, and micro markets in Garland manufacturing plants, warehouses, and distribution centers, from the I-635 and I-30 industrial areas to the Bush Turnpike. We plan service around your shifts, docks, and safety rules. Equipment, delivery, and setup are free at Garland locations with at least 50 people in total foot traffic, counting employees and visitors, and no long-term contract is required.",
+			"equipment": [
+				{
+					"name": "Snack and drink vending machines",
+					"href": "/our-services/vending-machine/",
+					"note": "a small footprint for shop-floor break areas, shipping offices, and guard shacks"
+				},
+				{
+					"name": "AI smart coolers",
+					"href": "/our-services/ai-smart-cooler/",
+					"note": "sandwiches, meals, and cold drinks behind a tap-to-unlock door, open 24/7 for second and third shift"
+				},
+				{
+					"name": "Micro markets",
+					"href": "/our-services/micro-markets/",
+					"note": "a self-checkout store for plants and warehouses with hundreds of people on site"
+				},
+				{
+					"name": "Office coffee and water",
+					"href": "/our-services/coffee-water/",
+					"note": "machine installation is free; coffee, tea, water, and supplies are billed"
+				},
+				{
+					"name": "Vending repair and moving",
+					"href": "/our-services/vending-repair/",
+					"note": "we fix and move machines across Garland, including machines another company supplied"
+				}
+			],
+			"switchReasons": [
+				{
+					"name": "Empty machines by third shift",
+					"note": "Real-time monitoring tells us when a machine needs service, so night crews are not left with empty slots."
+				},
+				{
+					"name": "Machines down for days",
+					"note": "Local technicians respond to reported issues within 24 hours, including after hours."
+				},
+				{
+					"name": "Cash-only machines",
+					"note": "Every machine takes cards, mobile wallets, and tap-to-pay."
+				},
+				{
+					"name": "Snacks, but no real food",
+					"note": "Smart coolers and micro markets add fresh sandwiches and meals for crews who cannot leave the site for lunch."
+				},
+				{
+					"name": "A contract you can't leave",
+					"note": "No long-term contract is required."
+				}
+			],
+			"faqs": [
+				{
+					"question": "Do you place vending machines in Garland manufacturing plants?",
+					"answer": "Yes. We install equipment in break areas away from the production floor, follow your safety rules on every visit, and stock food and drinks that hold crews through a long shift."
+				},
+				{
+					"question": "Do you provide warehouse vending in Garland, TX?",
+					"answer": "Yes. We place vending machines, smart coolers, and micro markets in Garland warehouses and distribution centers along I-635, I-30, and the Bush Turnpike. Restocking is planned around your shifts and dock times."
+				},
+				{
+					"question": "Can you serve a food plant with strict hygiene rules?",
+					"answer": "Yes. We place equipment in break rooms outside production areas and follow your site's hygiene, safety, and visitor rules on every service visit."
+				},
+				{
+					"question": "Our machines came from another vendor. Can you service them?",
+					"answer": "Yes. Texas Vending repairs vending machines, smart coolers, and coffee machines no matter who supplied them, or we can replace them at a qualifying site."
+				},
+				{
+					"question": "How do I get free vending machines in Garland?",
+					"answer": "Tell us about your location and headcount. We walk the site, confirm whether it qualifies, and recommend the right equipment. At a qualifying Garland location with at least 50 people in total foot traffic, the machines, delivery, setup, and service cost nothing."
+				}
+			],
+			"photos": [
+				"workers-breakroom-vending.jpeg",
+				"technician-vending.jpg"
+			]
+		},
+		"guide": {
+			"title": "Garland, TX Vending for Manufacturing Plants & Warehouses",
+			"description": "Vending machines, smart coolers, and micro markets for Garland, TX manufacturing plants and warehouses. Free placement, every shift, no long-term contract.",
+			"heading": "Garland Manufacturing Plants and Warehouses",
+			"summary": "Garland has been an industrial city since World War II. Today its largest private workplaces are food plants, heavy equipment and power equipment makers, and warehouses along I-635 and I-30.",
+			"sections": [
+				{
+					"heading": "Food and Consumer Product Plants in Garland",
+					"eyebrow": "Food manufacturing",
+					"photo": "plant-workers-lunch.avif",
+					"paragraphs": [
+						"Kraft Heinz has made food in Garland for decades. Its 266,000-square-foot Garland plant is the company's largest maker of Lunchables, Oscar Mayer Naturals, Kraft barbecue sauce, and Velveeta Skillets, and a $25 million expansion announced in 2019 added two production lines. Resistol, the hat maker, also manufactures in Garland."
+					],
+					"need": "Food plant crews take short breaks outside the production area. A micro market or smart cooler in the break room gives them a real meal in a few minutes. See <a href=\"/industries-we-serve/manufacturing-facilities/\">manufacturing vending</a> and our guide to <a href=\"/blog/manufacturing-plant-vending/\">manufacturing plant vending in North Texas</a>."
+				},
+				{
+					"heading": "Heavy Equipment and Power Equipment Plants",
+					"eyebrow": "Industrial manufacturing",
+					"photo": "worker-cashless-cooler.webp",
+					"paragraphs": [
+						"Epiroc builds Pit Viper and DM drill rigs in Garland and opened its Surface Mining Automation Center on North First Street in 2024. In May 2026, Maverick Power announced new facilities in the Garland and Dallas areas to build switchgear and power equipment for data centers, with more than 1 million square feet of new space and an expected 2,000 jobs across North Texas."
+					],
+					"need": "Assembly and shop crews work long shifts and often cannot leave the site. Smart coolers open 24/7 keep sandwiches, meals, and drinks close for every shift. Read our <a href=\"/blog/night-shift-break-room-food/\">night shift break room guide</a>."
+				},
+				{
+					"heading": "Warehouse Vending in Garland",
+					"eyebrow": "Warehouses and distribution",
+					"photo": "warehouse-worker-break.avif",
+					"paragraphs": [
+						"Garland's warehouses sit along I-635, I-30, and the President George Bush Turnpike, with quick access to Dallas and the rest of DFW. Older sites are being rebuilt for logistics: a former Raytheon campus in Garland was demolished and replaced with three new industrial buildings."
+					],
+					"need": "Dock crews, pickers, and drivers work early, late, and weekend shifts. A smart cooler or micro market near the dock gives them food without leaving the site. See our <a href=\"/industries-we-serve/warehouses/\">warehouse vending</a> and <a href=\"/industries-we-serve/logistics/\">logistics vending</a> pages."
+				}
+			],
+			"faqs": []
+		}
 	},
 	{
 		"slug": "grand-prairie",
