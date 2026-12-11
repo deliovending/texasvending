@@ -17,7 +17,7 @@
 		{ "source": "/about-us/cities/:city(melissa|anna){/}?", "destination": "/about-us/cities/mckinney/", "statusCode": 301 },
 		{ "source": "/about-us/cities/celina{/}?", "destination": "/about-us/cities/prosper/", "statusCode": 301 },
 		{ "source": "/about-us/cities/desoto-vending{/}?", "destination": "/about-us/cities/desoto/", "statusCode": 301 },
-		{ "source": "/about-us/cities/:city(red-oak|lancaster|duncanville){/}?", "destination": "/about-us/cities/desoto/", "statusCode": 301 },
+		{ "source": "/about-us/cities/:city(lancaster|duncanville){/}?", "destination": "/about-us/cities/desoto/", "statusCode": 301 },
 		{ "source": "/about-us/cities/ferris{/}?", "destination": "/about-us/cities/waxahachie/", "statusCode": 301 },
 		{ "source": "/about-us/cities/las-colinas-vending{/}?", "destination": "/about-us/cities/las-colinas/", "statusCode": 301 },
 		{ "source": "/about-us/service-areas/dallas-vending-services{/}?", "destination": "/about-us/cities/dallas/", "statusCode": 301 },

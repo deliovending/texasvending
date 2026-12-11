@@ -114,11 +114,15 @@ const faqs = [
 				<>
 					<h3>Towns in this area</h3>
 					<ul>
-						{city.towns.map((town) => (
-							<li>
-								<strong>{town.name}</strong> ({town.county}): {town.note}
-							</li>
-						))}
+						{city.towns.map((town) => {
+							// Link a town to its own page when it has one
+							const townPage = cities.find((c) => c.name === town.name && c.slug !== city.slug);
+							return (
+								<li>
+									<strong>{townPage ? <a href={cityHref(townPage)}>{town.name}</a> : town.name}</strong> ({town.county}): {town.note}
+								</li>
+							);
+						})}
 					</ul>
 					<h3>Business areas</h3>
 				</>

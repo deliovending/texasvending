@@ -2729,7 +2729,8 @@ export const cities: City[] = [
 			"irving",
 			"dallas",
 			"desoto",
-			"fort-worth"
+			"fort-worth",
+			"midlothian"
 		],
 		"photos": [
 			"warehouse-smart-vending.webp",
@@ -2868,6 +2869,369 @@ export const cities: City[] = [
 		}
 	},
 	{
+		"slug": "red-oak",
+		"name": "Red Oak",
+		"region": "South Dallas and Ellis County",
+		"county": "Ellis County",
+		"highways": "I-35E (US-77) and SH-342",
+		"about": [
+			"Red Oak sits on I-35E in northern Ellis County, just south of the Dallas County line. It is growing fast: the Census Bureau estimates 20,394 residents in 2025, up from 19,397 a year earlier. Much of that growth comes from data centers. Compass Datacenters, Google, and DataBank have all planned large campuses here, and suppliers such as Schneider Electric have followed.",
+			"Data centers run around the clock with small, badged crews, while construction, integration, and aerospace plants run full shifts. Break rooms here need food behind the security line and service visits that follow site access rules."
+		],
+		"businessAreas": [
+			{
+				"name": "Compass Datacenters Red Oak campus",
+				"note": "five buildings and 180 megawatts online by 2025, planned for 10 buildings and 360 megawatts"
+			},
+			{
+				"name": "Google and DataBank sites",
+				"note": "Google's second Texas data center and DataBank's planned 480-megawatt campus"
+			},
+			{
+				"name": "Schneider Electric integration facility",
+				"note": "105,000-square-foot plant that builds modular data center equipment"
+			},
+			{
+				"name": "Qarbon Aerospace headquarters",
+				"note": "more than 772,000 square feet of aerostructures manufacturing"
+			}
+		],
+		"focus": [
+			"datacenter",
+			"manufacturing",
+			"warehouses",
+			"education",
+			"offices"
+		],
+		"nearby": [
+			"desoto",
+			"waxahachie",
+			"midlothian",
+			"dallas"
+		],
+		"photos": [
+			"lobby-smart-vending.jpg",
+			"smart-cooler-unlock.jpg",
+			"micro-market-stations.jpg",
+			"drink-coolers-kiosk.jpeg",
+			"team-break.jpg",
+			"phone-pay-vending.jpg"
+		],
+		"faq": {
+			"question": "Our data center is behind badge and escort rules. Can you still service it?",
+			"answer": "Yes. We schedule visits around your access rules, and smart coolers and micro markets keep meals and drinks inside the secure area so staff do not have to leave."
+		},
+		"sources": [
+			"https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025_48.csv",
+			"https://en.wikipedia.org/wiki/Red_Oak,_Texas",
+			"https://www.commercialsearch.com/news/compass-datacenters-lands-326m-for-dfw-campus/",
+			"https://dallasinnovates.com/google-expanding-its-north-texas-presence-with-600m-investment-in-new-red-oak-data-center/",
+			"https://datacenters.google/locations/texas",
+			"https://dallasinnovates.com/databank-announces-new-480mw-north-texas-data-center-campus-featuring-eight-two-story-data-centers/",
+			"https://www.se.com/us/en/about-us/newsroom/news/press-releases/schneider-electric-opens-data-center-integration-facility-in-red-oak-tx-66739ba970de4cb867027917",
+			"https://www.wboc.com/online_features/press_releases/qarbon-aerospace-expands-classified-defense-capabilities-at-red-oak-texas-headquarters/article_0385012b-20c7-5aaa-9efd-bec976209d44.html",
+			"https://schools.texastribune.org/districts/red-oak-isd/"
+		],
+		"keywordPage": {
+			"title": "Data Center and Plant Vending in Red Oak, TX",
+			"description": "Vending machines, smart coolers, and micro markets for Red Oak, TX data centers and plants along I-35E. Free placement, every shift, no long-term contract.",
+			"intro": "Texas Vending puts AI smart coolers, micro markets, and vending machines in Red Oak data centers, integration plants, and manufacturing sites along I-35E. We plan service around your shifts and badge rules. Equipment, delivery, and setup are free at Red Oak locations with at least 50 people in total foot traffic, counting employees and visitors, and no long-term contract is required.",
+			"equipment": [
+				{
+					"name": "Snack and drink vending machines",
+					"href": "/our-services/vending-machine/",
+					"note": "a small footprint for shop-floor break areas, shipping offices, and guard shacks"
+				},
+				{
+					"name": "AI smart coolers",
+					"href": "/our-services/ai-smart-cooler/",
+					"note": "sandwiches, meals, and cold drinks behind a tap-to-unlock door, open 24/7 for every shift"
+				},
+				{
+					"name": "Micro markets",
+					"href": "/our-services/micro-markets/",
+					"note": "a self-checkout store for data center campuses and plants with hundreds of people on site"
+				},
+				{
+					"name": "Office coffee and water",
+					"href": "/our-services/coffee-water/",
+					"note": "machine installation is free; coffee, tea, water, and supplies are billed"
+				},
+				{
+					"name": "Vending repair and moving",
+					"href": "/our-services/vending-repair/",
+					"note": "we fix and move machines across Red Oak, including machines another company supplied"
+				}
+			],
+			"switchReasons": [
+				{
+					"name": "Empty machines by third shift",
+					"note": "Real-time monitoring tells us when a machine needs service, so night crews are not left with empty slots."
+				},
+				{
+					"name": "Machines down for days",
+					"note": "Local technicians respond to reported issues within 24 hours, including after hours."
+				},
+				{
+					"name": "Cash-only machines",
+					"note": "Every machine takes cards, mobile wallets, and tap-to-pay."
+				},
+				{
+					"name": "Snacks, but no real food",
+					"note": "Smart coolers and micro markets add fresh sandwiches and meals for crews who cannot leave the site for lunch."
+				},
+				{
+					"name": "A contract you can't leave",
+					"note": "No long-term contract is required."
+				}
+			],
+			"faqs": [
+				{
+					"question": "Do you provide data center vending in Red Oak, TX?",
+					"answer": "Yes. We place smart coolers, micro markets, and vending machines in Red Oak data centers, inside the secure area when your rules allow it. Visits are planned around your badge and escort requirements."
+				},
+				{
+					"question": "Can construction and contractor crews use the machines?",
+					"answer": "Yes. Contractors and visitors count toward total foot traffic, and every machine takes cards, mobile wallets, and tap-to-pay, so crews do not need cash."
+				},
+				{
+					"question": "Do you place vending machines in Red Oak manufacturing plants?",
+					"answer": "Yes. We install equipment in break areas away from the production floor, follow your safety rules on every visit, and stock food and drinks that hold crews through a long shift."
+				},
+				{
+					"question": "Our machines came from another vendor. Can you service them?",
+					"answer": "Yes. Texas Vending repairs vending machines, smart coolers, and coffee machines no matter who supplied them, or we can replace them at a qualifying site."
+				},
+				{
+					"question": "How do I get free vending machines in Red Oak?",
+					"answer": "Tell us about your location and headcount. We walk the site, confirm whether it qualifies, and recommend the right equipment. At a qualifying Red Oak location with at least 50 people in total foot traffic, the machines, delivery, setup, and service cost nothing."
+				}
+			],
+			"photos": [
+				"workers-breakroom-vending.jpeg",
+				"technician-vending.jpg"
+			]
+		},
+		"guide": {
+			"title": "Red Oak, TX Vending for Data Centers & Manufacturing Plants",
+			"description": "Vending machines, smart coolers, and micro markets for Red Oak, TX data centers and plants along I-35E. Free placement, every shift, no long-term contract.",
+			"heading": "Red Oak Data Centers and Plants",
+			"summary": "Red Oak has become one of the busiest data center towns south of Dallas. Around the campuses, plants that build data center equipment and aircraft parts add hundreds of shift workers.",
+			"sections": [
+				{
+					"heading": "Data Center Vending in Red Oak",
+					"eyebrow": "Data centers",
+					"photo": "worker-cashless-cooler.webp",
+					"paragraphs": [
+						"Compass Datacenters bought 225 acres in Red Oak in 2020. By 2025, five buildings with 180 megawatts were online, and the campus is planned for 10 buildings and 360 megawatts. Google announced a $600 million Red Oak data center in 2023, its second in Texas, and DataBank announced a 480-megawatt campus on 292 acres in 2024."
+					],
+					"need": "Technicians and security staff work around the clock behind badge rules, often far from food. A smart cooler or micro market inside the secure area keeps meals and drinks on site. See <a href=\"/industries-we-serve/data-center/\">data center vending</a> and our guide to <a href=\"/blog/data-center-break-room/\">data center break rooms</a>."
+				},
+				{
+					"heading": "Manufacturing Plant Vending in Red Oak",
+					"eyebrow": "Manufacturing",
+					"photo": "plant-manager-vending.png",
+					"paragraphs": [
+						"Schneider Electric opened a 105,000-square-foot integration facility in Red Oak in 2024 that builds prefabricated data center equipment and created more than 200 jobs. Qarbon Aerospace has its headquarters here, with more than 772,000 square feet of aerostructures manufacturing space, and is adding classified composites space."
+					],
+					"need": "Plant crews need food that fits a 30-minute break, kept in break areas away from the production floor, and service visits that follow your safety rules. See <a href=\"/industries-we-serve/manufacturing-facilities/\">manufacturing vending</a> and our guide to <a href=\"/blog/manufacturing-plant-vending/\">manufacturing plant vending in North Texas</a>."
+				}
+			],
+			"faqs": []
+		}
+	},
+	{
+		"slug": "midlothian",
+		"name": "Midlothian",
+		"region": "South Dallas and Ellis County",
+		"county": "Ellis County",
+		"highways": "US-287, US-67, and the SH-360 connection",
+		"about": [
+			"Midlothian sits where US-287 and US-67 meet in Ellis County. The Census Bureau estimates 46,683 residents in 2025, up from 35,125 in the 2020 Census. It has long been a heavy-industry town: the Gerdau steel mill and three cement plants run by Ash Grove, Amrize, and Quikrete are among its largest workplaces.",
+			"Distribution has grown fast too. Target runs a 1,350,000-square-foot distribution center on Power Way, and Medline is building a 1.2 million-square-foot center due in 2027. Google operates its first Texas data center here, and Methodist Midlothian Medical Center opened in 2020. Most of these sites run more than one shift."
+		],
+		"businessAreas": [
+			{
+				"name": "Gerdau steel mill and cement plants",
+				"note": "Gerdau, Ash Grove, Amrize, and Quikrete, among the city's largest employers"
+			},
+			{
+				"name": "Railport and Southern Star Logistics Park",
+				"note": "large distribution buildings near US-67"
+			},
+			{
+				"name": "Target distribution center",
+				"note": "1,350,000 square feet on Power Way"
+			},
+			{
+				"name": "Google Midlothian data center",
+				"note": "Google's first data center in Texas"
+			},
+			{
+				"name": "Methodist Midlothian Medical Center",
+				"note": "hospital just off US-287 that opened in 2020"
+			}
+		],
+		"focus": [
+			"manufacturing",
+			"warehouses",
+			"logistics",
+			"datacenter",
+			"hospitals",
+			"education"
+		],
+		"nearby": [
+			"waxahachie",
+			"red-oak",
+			"desoto",
+			"grand-prairie",
+			"arlington"
+		],
+		"photos": [
+			"warehouse-cafeteria.avif",
+			"plant-workers-lunch.avif",
+			"multi-door-cooler.jpeg",
+			"smart-cooler-fresh-food.jpeg",
+			"full-line-vending.jpeg",
+			"stocking-fresh-food.jpg"
+		],
+		"faq": {
+			"question": "Our plant runs three shifts. Can night crews get real food?",
+			"answer": "Yes. Smart coolers and micro markets are open 24/7 and can carry sandwiches, meals, and protein snacks. Real-time monitoring tells us when stock runs low, so the night shift is not left with empty slots."
+		},
+		"sources": [
+			"https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025_48.csv",
+			"https://en.wikipedia.org/wiki/Midlothian,_Texas",
+			"https://www.midlothian-tx.org/workforce-education/",
+			"https://aist.org/gerdau-plans-capacity-boost-at-texas-mill",
+			"https://www.ashgrove.com/midlothian",
+			"https://www.worldcement.com/the-americas/26052026/amrize-modernising-midlothian-cement-plant-to-increase-throughput-and-loading-efficiency/",
+			"https://www.tdlr.texas.gov/TABS/Search/Print/TABS2025024741",
+			"https://newsroom.medline.com/company-news/midlothian-dc-groundbreaking/",
+			"https://www.commercialsearch.com/news/?p=1004719041",
+			"https://www.tdlr.texas.gov/TABS/Projects/TABS2026027928",
+			"https://blog.google/inside-google/company-announcements/texas-expansion-more-office-space-and-data-center/",
+			"https://www.methodisthealthsystem.org/press-releases/2020/methodist-health-system-opens-newest-hospital-in",
+			"https://schools.texastribune.org/districts/midlothian-isd/"
+		],
+		"keywordPage": {
+			"title": "Plant and Warehouse Vending in Midlothian, TX",
+			"description": "Vending machines, smart coolers, and micro markets for Midlothian, TX steel and cement plants and distribution centers. Free placement, no long-term contract.",
+			"intro": "Texas Vending puts vending machines, AI smart coolers, and micro markets in Midlothian steel and cement plants, distribution centers, and data centers along US-287 and US-67. We plan service around your shifts, docks, and safety rules. Equipment, delivery, and setup are free at Midlothian locations with at least 50 people in total foot traffic, counting employees and visitors, and no long-term contract is required.",
+			"equipment": [
+				{
+					"name": "Snack and drink vending machines",
+					"href": "/our-services/vending-machine/",
+					"note": "a small footprint for shop-floor break areas, shipping offices, and guard shacks"
+				},
+				{
+					"name": "AI smart coolers",
+					"href": "/our-services/ai-smart-cooler/",
+					"note": "sandwiches, meals, and cold drinks behind a tap-to-unlock door, open 24/7 for every shift"
+				},
+				{
+					"name": "Micro markets",
+					"href": "/our-services/micro-markets/",
+					"note": "a self-checkout store for plants and distribution centers with hundreds of people on site"
+				},
+				{
+					"name": "Office coffee and water",
+					"href": "/our-services/coffee-water/",
+					"note": "machine installation is free; coffee, tea, water, and supplies are billed"
+				},
+				{
+					"name": "Vending repair and moving",
+					"href": "/our-services/vending-repair/",
+					"note": "we fix and move machines across Midlothian, including machines another company supplied"
+				}
+			],
+			"switchReasons": [
+				{
+					"name": "Empty machines by third shift",
+					"note": "Real-time monitoring tells us when a machine needs service, so night crews are not left with empty slots."
+				},
+				{
+					"name": "Machines down for days",
+					"note": "Local technicians respond to reported issues within 24 hours, including after hours."
+				},
+				{
+					"name": "Cash-only machines",
+					"note": "Every machine takes cards, mobile wallets, and tap-to-pay."
+				},
+				{
+					"name": "Snacks, but no real food",
+					"note": "Smart coolers and micro markets add fresh sandwiches and meals for crews who cannot leave the site for lunch."
+				},
+				{
+					"name": "A contract you can't leave",
+					"note": "No long-term contract is required."
+				}
+			],
+			"faqs": [
+				{
+					"question": "Do you place vending machines in Midlothian steel and cement plants?",
+					"answer": "Yes. We install equipment in break areas away from the production floor, follow your safety and PPE rules on every visit, and stock food and drinks that hold crews through a long, hot shift."
+				},
+				{
+					"question": "Do you provide warehouse vending in Midlothian, TX?",
+					"answer": "Yes. We place vending machines, smart coolers, and micro markets in Midlothian distribution centers, including the Railport area and the US-67 and US-287 corridors. Restocking is planned around your shifts and dock times."
+				},
+				{
+					"question": "Do you stock drinks for crews working in Texas heat?",
+					"answer": "Yes. We stock water, sports drinks, and electrolyte drinks alongside sodas and energy drinks, and real-time monitoring shows when they run low during hot months."
+				},
+				{
+					"question": "Our machines came from another vendor. Can you service them?",
+					"answer": "Yes. Texas Vending repairs vending machines, smart coolers, and coffee machines no matter who supplied them, or we can replace them at a qualifying site."
+				},
+				{
+					"question": "How do I get free vending machines in Midlothian?",
+					"answer": "Tell us about your location and headcount. We walk the site, confirm whether it qualifies, and recommend the right equipment. At a qualifying Midlothian location with at least 50 people in total foot traffic, the machines, delivery, setup, and service cost nothing."
+				}
+			],
+			"photos": [
+				"workers-breakroom-vending.jpeg",
+				"technician-vending.jpg"
+			]
+		},
+		"guide": {
+			"title": "Midlothian, TX Vending for Plants & Distribution Centers",
+			"description": "Vending machines, smart coolers, and micro markets for Midlothian, TX steel and cement plants and distribution centers. Free placement, no long-term contract.",
+			"heading": "Midlothian Plants, Distribution Centers, and Data Centers",
+			"summary": "Midlothian's biggest workplaces are a steel mill, three cement plants, and a growing ring of distribution centers. Google's data center and a new hospital add round-the-clock staff.",
+			"sections": [
+				{
+					"heading": "Steel and Cement Plant Vending in Midlothian",
+					"eyebrow": "Heavy industry",
+					"photo": "industrial-yard-supervisors.webp",
+					"paragraphs": [
+						"Gerdau's Midlothian steel mill employs 1,000 to 1,250 people, and a 2022 investment raised its capacity to about 2 million tons a year. Three cement plants operate in the city: Ash Grove, running since 1966, Amrize, which produces more than 2 million tons a year, and Quikrete. Sunrider Manufacturing and SunOpta each employ 300 to 500 people, and Quality Tube is opening its first U.S. plant here with 400 new jobs."
+					],
+					"need": "Crews in heat, dust, and PPE need cold drinks and real food close to the break area, and service visits that follow site safety rules. See <a href=\"/industries-we-serve/manufacturing-facilities/\">manufacturing vending</a> and our guide to <a href=\"/blog/manufacturing-plant-vending/\">manufacturing plant vending in North Texas</a>."
+				},
+				{
+					"heading": "Distribution Center Vending in Midlothian",
+					"eyebrow": "Warehouses and distribution",
+					"photo": "distribution-breakroom.jpeg",
+					"paragraphs": [
+						"Target's Midlothian distribution center covers 1,350,000 square feet and employs 1,000 to 1,250 people. Medline broke ground on a 1.2 million-square-foot distribution center in 2026, due in 2027. DW Distribution leased about 550,000 square feet at Southern Star Logistics Park near US-67, and Hillwood plans a 1 million-square-foot building at Crossroads Logistics Park. QuikTrip also runs a distribution center in the city."
+					],
+					"need": "Large buildings need food close to each break area, and peak season needs more frequent restocking. A micro market or several smart coolers can serve a big crew. See our <a href=\"/industries-we-serve/warehouses/\">warehouse vending</a> and <a href=\"/industries-we-serve/logistics/\">logistics vending</a> pages."
+				},
+				{
+					"heading": "Data Center and Hospital Vending in Midlothian",
+					"eyebrow": "Data centers and health care",
+					"photo": "smart-coolers-kitchen.jpeg",
+					"paragraphs": [
+						"Google announced a $600 million investment in 2019 to build its first Texas data center in Midlothian along US-67. Methodist Midlothian Medical Center opened in November 2020 on a 67-acre campus just off US-287 and completed a $20 million expansion with 30 new inpatient beds in 2024."
+					],
+					"need": "Data center and hospital staff work nights, weekends, and holidays. Smart coolers and micro markets give them fresh food at any hour. See <a href=\"/industries-we-serve/data-center/\">data center vending</a> and <a href=\"/industries-we-serve/hospitals/\">hospital vending</a>."
+				}
+			],
+			"faqs": []
+		}
+	},
+	{
 		"slug": "desoto",
 		"name": "DeSoto",
 		"region": "South Dallas and Ellis County",
@@ -2910,7 +3274,9 @@ export const cities: City[] = [
 			"waxahachie",
 			"kaufman",
 			"arlington",
-			"grand-prairie"
+			"grand-prairie",
+			"red-oak",
+			"midlothian"
 		],
 		"towns": [
 			{
@@ -3189,7 +3555,9 @@ export const cities: City[] = [
 		"nearby": [
 			"desoto",
 			"kaufman",
-			"dallas"
+			"dallas",
+			"red-oak",
+			"midlothian"
 		],
 		"photos": [
 			"employee-cafeteria.png",
