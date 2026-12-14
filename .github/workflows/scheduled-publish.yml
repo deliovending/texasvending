@@ -2,8 +2,9 @@
 # src/data/industry-updates.ts. Each morning this checks for one dated today and, if there is one, asks
 # Vercel to rebuild the site and then submits the sitemap to IndexNow.
 #
-# Blog posts are no longer published on a schedule (owner request, 2026-11-30). New posts stay
+# Blog posts are not auto-published (owner request, 2026-11-30). New posts stay
 # `draft: true` until the owner reads them; publishing a post means setting `draft: false` and pushing.
+# An approved post with a future pubDate goes live on the rebuild that runs that morning.
 #
 # One-time setup:
 #   1. Vercel > Project > Settings > Git > Deploy Hooks: create a hook for the main branch.
@@ -33,6 +34,13 @@ jobs:
             if [ "$(date -u -d "$d +2 months" +%Y-%m-%d)" = "$today" ]; then
               echo "Refresh from ${d} is two months old today; hiding its date"
               pages="${pages} ${d}"
+            fi
+          done
+          # An approved post (draft: false) with a future pubDate stays hidden until a build on that day.
+          for f in $(grep -l "^pubDate: ${today}" src/content/blog/*.mdx || true); do
+            if grep -q "^draft: false" "$f"; then
+              echo "Approved blog post dated today: $f"
+              pages="${pages} ${f}"
             fi
           done
           if [ -n "$pages" ] || [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
