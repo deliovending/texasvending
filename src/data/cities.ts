@@ -331,7 +331,8 @@ export const cities: City[] = [
 			"keller",
 			"hurst",
 			"arlington",
-			"roanoke"
+			"roanoke",
+			"burleson"
 		],
 		"photos": [
 			"distribution-breakroom.jpeg",
@@ -416,7 +417,8 @@ export const cities: City[] = [
 			"bedford",
 			"hurst",
 			"irving",
-			"grand-prairie"
+			"grand-prairie",
+			"burleson"
 		],
 		"photos": [
 			"plant-manager-vending.png",
@@ -3085,7 +3087,8 @@ export const cities: City[] = [
 			"red-oak",
 			"desoto",
 			"grand-prairie",
-			"arlington"
+			"arlington",
+			"burleson"
 		],
 		"photos": [
 			"warehouse-cafeteria.avif",
@@ -3329,6 +3332,191 @@ export const cities: City[] = [
 			"https://www.compassdatacenters.com/press-releases/compass-datacenters-adds-second-dallas-area-campus/",
 			"https://holtlunsford.com/hlc-properties/industrial/park-2035/"
 		]
+	},
+	{
+		"slug": "burleson",
+		"name": "Burleson",
+		"region": "Fort Worth and Tarrant County",
+		"county": "Johnson and Tarrant Counties",
+		"highways": "I-35W, SH-174, and the Chisholm Trail Parkway",
+		"about": [
+			"Burleson sits on I-35W just south of Fort Worth, mostly in Johnson County with part in Tarrant County. The Census Bureau estimates 56,907 residents in 2025, up from about 48,000 in 2020. Its industrial base is HighPoint Business Park, a 230-acre park on both sides of I-35W that has created more than 1,500 jobs, with food plants, cold storage, and manufacturers.",
+			"Burleson ISD is the city's largest employer, followed by the city, retail, and a growing list of plants: Air Center Helicopter, Golden State Foods, Champion Buildings, Basden Steel, and Hayes & Stolz. Paris Baguette is building a 267,000-square-foot bakery plant with 450 jobs. Food plants and cold storage run early and overnight shifts, so break rooms need food at every hour."
+		],
+		"businessAreas": [
+			{
+				"name": "HighPoint Business Park",
+				"note": "230 acres on both sides of I-35W with food plants, cold storage, and manufacturers"
+			},
+			{
+				"name": "Hooper Business Park",
+				"note": "business park where trade school Craftmasters committed in 2023 to a campus with at least 400 jobs"
+			},
+			{
+				"name": "Texas Health Huguley Hospital",
+				"note": "356-bed hospital on the South Freeway (I-35W)"
+			},
+			{
+				"name": "Old Town Burleson",
+				"note": "downtown district with 21 restaurants and 11 shops"
+			}
+		],
+		"focus": [
+			"manufacturing",
+			"warehouses",
+			"logistics",
+			"hospitals",
+			"education",
+			"offices"
+		],
+		"nearby": [
+			"fort-worth",
+			"arlington",
+			"midlothian",
+			"grand-prairie"
+		],
+		"photos": [
+			"plant-workers-lunch.avif",
+			"drink-coolers-snacks.webp",
+			"micro-market-shelving.jpg",
+			"smart-cooler-unlock.jpg",
+			"vending-row.jpeg",
+			"coffee-station.jpg"
+		],
+		"faq": {
+			"question": "Our food plant runs early and overnight shifts. Can those crews get real food?",
+			"answer": "Yes. Smart coolers and micro markets are open 24/7 and can carry sandwiches, meals, and protein snacks. Real-time monitoring tells us when stock runs low, so early and night shifts are not left with empty slots."
+		},
+		"sources": [
+			"https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025_48.csv",
+			"https://www.burlesontx.com/documentcenter/view/33762/city-of-burleson-fy-2024-ACFR",
+			"https://www.ntta.org/chisholm-trail-parkway-ctp",
+			"https://citybudgets.tarrantcounty.com/flipbook/CityBudgets/2024/Burleson/files/basic-html/page26.html",
+			"https://citybudgets.tarrantcounty.com/flipbook/CityBudgets/2025/Burleson/files/basic-html/page14.html",
+			"https://burlesontx.com/CivicAlerts.asp?AID=3114",
+			"https://www.refrigeratedfrozenfood.com/articles/102843-vertical-cold-storage-opens-texas-distribution-center",
+			"https://burlesontx.com/DocumentCenter/View/37477/Civic-Academy-2026---EDC-pptx",
+			"https://www.texashealth.org/locations/texas-health-huguley",
+			"https://www.nadadventist.org/?p=5437",
+			"https://burlesontx.com/2530/Craftmasters",
+			"https://schools.texastribune.org/districts/burleson-isd/"
+		],
+		"keywordPage": {
+			"title": "Food Plant and Warehouse Vending in Burleson, TX",
+			"description": "Vending machines, smart coolers, and micro markets for Burleson, TX food plants, warehouses, and manufacturers on I-35W. Free placement, no long-term contract.",
+			"intro": "Texas Vending puts vending machines, AI smart coolers, and micro markets in Burleson food plants, cold storage warehouses, and manufacturers, from HighPoint Business Park to the I-35W corridor. We plan service around your shifts, docks, and safety rules. Equipment, delivery, and setup are free at Burleson locations with at least 50 people in total foot traffic, counting employees and visitors, and no long-term contract is required.",
+			"equipment": [
+				{
+					"name": "Snack and drink vending machines",
+					"href": "/our-services/vending-machine/",
+					"note": "a small footprint for shop-floor break areas, shipping offices, and guard shacks"
+				},
+				{
+					"name": "AI smart coolers",
+					"href": "/our-services/ai-smart-cooler/",
+					"note": "sandwiches, meals, and cold drinks behind a tap-to-unlock door, open 24/7 for early and overnight shifts"
+				},
+				{
+					"name": "Micro markets",
+					"href": "/our-services/micro-markets/",
+					"note": "a self-checkout store for plants and warehouses with hundreds of people on site"
+				},
+				{
+					"name": "Office coffee and water",
+					"href": "/our-services/coffee-water/",
+					"note": "machine installation is free; coffee, tea, water, and supplies are billed"
+				},
+				{
+					"name": "Vending repair and moving",
+					"href": "/our-services/vending-repair/",
+					"note": "we fix and move machines across Burleson, including machines another company supplied"
+				}
+			],
+			"switchReasons": [
+				{
+					"name": "Empty machines by third shift",
+					"note": "Real-time monitoring tells us when a machine needs service, so night crews are not left with empty slots."
+				},
+				{
+					"name": "Machines down for days",
+					"note": "Local technicians respond to reported issues within 24 hours, including after hours."
+				},
+				{
+					"name": "Cash-only machines",
+					"note": "Every machine takes cards, mobile wallets, and tap-to-pay."
+				},
+				{
+					"name": "Snacks, but no real food",
+					"note": "Smart coolers and micro markets add fresh sandwiches and meals for crews who cannot leave the site for lunch."
+				},
+				{
+					"name": "A contract you can't leave",
+					"note": "No long-term contract is required."
+				}
+			],
+			"faqs": [
+				{
+					"question": "Do you place vending machines in Burleson food plants?",
+					"answer": "Yes. We place equipment in break rooms outside production areas and follow your site's hygiene, safety, and visitor rules on every service visit."
+				},
+				{
+					"question": "Do you provide warehouse vending in Burleson, TX?",
+					"answer": "Yes. We place vending machines, smart coolers, and micro markets in Burleson warehouses and cold storage buildings, including HighPoint Business Park and the I-35W corridor. Restocking is planned around your shifts and dock times."
+				},
+				{
+					"question": "Do you serve hospitals and medical offices in Burleson?",
+					"answer": "Yes. Hospital staff work nights, weekends, and holidays, so smart coolers and micro markets give them fresh food at any hour. Staff, patients, and visitors all count toward total foot traffic."
+				},
+				{
+					"question": "Our machines came from another vendor. Can you service them?",
+					"answer": "Yes. Texas Vending repairs vending machines, smart coolers, and coffee machines no matter who supplied them, or we can replace them at a qualifying site."
+				},
+				{
+					"question": "How do I get free vending machines in Burleson?",
+					"answer": "Tell us about your location and headcount. We walk the site, confirm whether it qualifies, and recommend the right equipment. At a qualifying Burleson location with at least 50 people in total foot traffic, the machines, delivery, setup, and service cost nothing."
+				}
+			],
+			"photos": [
+				"workers-breakroom-vending.jpeg",
+				"technician-vending.jpg"
+			]
+		},
+		"guide": {
+			"title": "Burleson, TX Vending for Food Plants, Warehouses & Hospitals",
+			"description": "Vending machines, smart coolers, and micro markets for Burleson, TX food plants, warehouses, and manufacturers on I-35W. Free placement, no long-term contract.",
+			"heading": "Burleson Food Plants, Manufacturers, and Health Care",
+			"summary": "Burleson's biggest private workplaces sit along I-35W: food plants and cold storage in HighPoint Business Park, a mix of manufacturers, and a large hospital. Most run more than one shift.",
+			"sections": [
+				{
+					"heading": "Food Plant and Cold Storage Vending in HighPoint Business Park",
+					"eyebrow": "Food plants and cold storage",
+					"photo": "warehouse-worker-break.avif",
+					"paragraphs": [
+						"HighPoint Business Park covers 230 acres on both sides of I-35W and has created more than 1,500 jobs. Golden State Foods runs a 200,000-square-foot food plant there with about 320 employees, McLane Classic Foods a 160,000-square-foot plant, and Chicken E Food Service a 100,000-square-foot headquarters and distribution center. Vertical Cold Storage opened a 400,000-square-foot cold storage building in Burleson in 2024, and Paris Baguette broke ground in 2025 on a 267,000-square-foot bakery plant with 450 jobs."
+					],
+					"need": "Food plant crews take short breaks outside the production area, and cold storage crews come off the floor cold and hungry. A micro market or smart cooler in the break room gives them a real meal in a few minutes. See <a href=\"/industries-we-serve/manufacturing-facilities/\">manufacturing vending</a> and <a href=\"/industries-we-serve/warehouses/\">warehouse vending</a>."
+				},
+				{
+					"heading": "Manufacturing Plant Vending in Burleson",
+					"eyebrow": "Manufacturing",
+					"photo": "plant-manager-vending.png",
+					"paragraphs": [
+						"Burleson's manufacturers range from aircraft to steel. Air Center Helicopter employs about 350 people, Champion Buildings about 300, Basden Steel about 150, and Hayes & Stolz, which has a 144,000-square-foot headquarters and plant in HighPoint, about 140. Wagner-Smith Equipment also manufactures in the park."
+					],
+					"need": "Plant crews need food that fits a 30-minute break, kept in break areas away from the production floor, and service visits that follow your safety rules. Read our guide to <a href=\"/blog/manufacturing-plant-vending/\">manufacturing plant vending in North Texas</a> and our <a href=\"/blog/night-shift-break-room-food/\">night shift break room guide</a>."
+				},
+				{
+					"heading": "Hospital Vending in Burleson",
+					"eyebrow": "Health care",
+					"photo": "waiting-area-vending.png",
+					"paragraphs": [
+						"Texas Health Huguley Hospital, a 356-bed hospital on the South Freeway, is a joint venture of Texas Health Resources and AdventHealth. A $73 million expansion announced in 2021 added a patient tower of more than 108,000 square feet and a larger emergency room."
+					],
+					"need": "Nurses, doctors, and support staff work around the clock, and visitors wait for hours. Smart coolers and micro markets give them fresh food at any hour. See <a href=\"/industries-we-serve/hospitals/\">hospital vending</a>."
+				}
+			],
+			"faqs": []
+		}
 	},
 	{
 		"slug": "hurst",
