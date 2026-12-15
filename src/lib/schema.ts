@@ -114,7 +114,8 @@ export function localBusinessSchema(options: { image?: string } = {}): LocalBusi
 			{ '@type': 'Place', name: 'Dallas–Fort Worth, Texas' },
 			{ '@type': 'Place', name: 'North Texas' },
 			// Place, not City: Alliance and Las Colinas are districts
-			...cities.flatMap((city) => (city.towns ? city.towns.map((town) => town.name) : [city.name])).map((name) => ({
+			// A town can have its own page and also sit in an area page's towns list, so drop repeats
+			...[...new Set(cities.flatMap((city) => (city.towns ? city.towns.map((town) => town.name) : [city.name])))].map((name) => ({
 				'@type': 'Place' as const,
 				name: `${name}, TX`,
 			})),
