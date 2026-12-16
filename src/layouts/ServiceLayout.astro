@@ -34,11 +34,13 @@ interface Props {
 	parent?: { name: string; url: string };
 	/** Cards linking to sibling pages. Defaults to the other service pages. */
 	related?: { heading: string; items: { name: string; href: string; summary: string }[] };
+	/** YYYY-MM-DD the page content last changed, for the WebPage schema */
+	dateModified?: string;
 }
 
 const { title, description, h1, eyebrow, intro, heroImage, heroAlt, serviceType, crumb, faqs, cta } = Astro.props;
 const { parent = { name: 'Our Services', url: '/our-services/' }, areaServed } = Astro.props;
-const { phone = { display: PHONE_DISPLAY, tel: PHONE_TEL } } = Astro.props;
+const { phone = { display: PHONE_DISPLAY, tel: PHONE_TEL }, dateModified } = Astro.props;
 const path = Astro.url.pathname;
 // A section's landing page gets no parent crumb and no sibling cards
 const isHub = path === parent.url;
@@ -55,7 +57,7 @@ const related = Astro.props.related ?? { heading: 'Other Breakroom Services', it
 const siblings = related.items.filter((item) => item.href !== path);
 ---
 
-<BaseLayout title={title} description={description} ogImage={socialImage.src}>
+<BaseLayout title={title} description={description} ogImage={socialImage.src} dateModified={dateModified}>
 	<SchemaMarkup
 		slot="head"
 		schema={[

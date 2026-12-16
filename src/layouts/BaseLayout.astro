@@ -14,6 +14,8 @@ interface Props {
 	canonicalURL?: string;
 	ogImage?: string;
 	noindex?: boolean;
+	/** YYYY-MM-DD the page content last changed, for the WebPage schema */
+	dateModified?: string;
 }
 
 const {
@@ -22,6 +24,7 @@ const {
 	canonicalURL = new URL(Astro.url.pathname, Astro.site).href,
 	ogImage,
 	noindex = false,
+	dateModified,
 } = Astro.props;
 
 const fullTitle = `${title} | ${SITE_NAME}`;
@@ -71,7 +74,7 @@ const ogImageURL = new URL(ogImage ?? (await getDefaultOgImage()), Astro.site).h
 		<Font cssVariable="--font-space-mono" />
 
 		<!-- WebPage schema mirrors this page's own title, description and canonical URL -->
-		<SchemaMarkup schema={webPageSchema({ name: fullTitle, url: canonicalURL, description })} />
+		<SchemaMarkup schema={webPageSchema({ name: fullTitle, url: canonicalURL, description, dateModified })} />
 		<slot name="head" />
 	</head>
 	<body class="flex min-h-screen flex-col bg-white font-sans text-ink">

@@ -59,6 +59,7 @@ export interface WebPageSchema {
 	name: string;
 	url: string;
 	description?: string;
+	dateModified?: string;
 	isPartOf: { '@type': 'WebSite'; '@id': string; name: string; url: string };
 	publisher: OrganizationRef;
 }
@@ -131,7 +132,8 @@ export function localBusinessSchema(options: { image?: string } = {}): LocalBusi
 	};
 }
 
-export function webPageSchema(page: { name: string; url: string; description?: string }): WebPageSchema {
+/** `dateModified` is a YYYY-MM-DD date, set on pages that show an update date */
+export function webPageSchema(page: { name: string; url: string; description?: string; dateModified?: string }): WebPageSchema {
 	const url = absoluteUrl(page.url);
 	return {
 		'@context': CONTEXT,
@@ -140,6 +142,7 @@ export function webPageSchema(page: { name: string; url: string; description?: s
 		name: page.name,
 		url,
 		...(page.description && { description: page.description }),
+		...(page.dateModified && { dateModified: page.dateModified }),
 		isPartOf: { '@type': 'WebSite', '@id': WEBSITE_ID, name: SITE_NAME, url: `${SITE_URL}/` },
 		publisher: businessRef,
 	};
