@@ -529,8 +529,124 @@ export const cities: City[] = [
 			"https://communityimpact.com/plano-north/development/sally-beauty-holdings-moving-headquarters-to-plano-from-denton/",
 			"https://www.streamdatacenters.com/news/sdc-breaks-ground-145000-sf-data-center-legacy-business-park/",
 			"https://en.wikipedia.org/wiki/Children%27s_Medical_Center_Plano",
-			"https://www.texashealth.org/locations/texas-health-plano"
-		]
+			"https://www.texashealth.org/locations/texas-health-plano",
+			"https://pressroom.toyota.com/toyota-opens-billion-dollar-north-american-headquarters-texas/",
+			"https://www.jpmorganchase.com/newsroom/press-releases/2026/friscooffice",
+			"https://www.insurancejournal.com/news/southcentral/2015/04/09/363854.htm",
+			"https://en.wikipedia.org/wiki/Medical_City_Plano"
+		],
+		"keywordPage": {
+			"title": "Corporate Office Vending in Plano, TX",
+			"description": "Corporate office vending in Plano, TX for Legacy West, Legacy Business Park, and hospitals: free smart coolers, micro markets, and coffee. No long-term contract.",
+			"intro": "Texas Vending provides corporate office vending in Plano, TX, from the headquarters campuses in Legacy West and Legacy Business Park to the data centers and hospitals across the city. We install, stock, and service AI smart coolers, micro markets, vending machines, and coffee at no cost to Plano locations with at least 50 people in total foot traffic, counting employees and visitors. No installation fee, no service fee, and no long-term contract.",
+			"equipment": [
+				{
+					"name": "Micro markets",
+					"href": "/our-services/micro-markets/",
+					"note": "a self-checkout store with fresh food, snacks, and drinks for campus buildings and large office floors"
+				},
+				{
+					"name": "AI smart coolers",
+					"href": "/our-services/ai-smart-cooler/",
+					"note": "fresh meals behind a tap-to-unlock door, one per floor or building, for teams that can't leave campus for lunch"
+				},
+				{
+					"name": "Office coffee and water",
+					"href": "/our-services/coffee-water/",
+					"note": "machine installation is free; coffee, tea, water, and supplies are billed"
+				},
+				{
+					"name": "Snack and drink vending machines",
+					"href": "/our-services/vending-machine/",
+					"note": "a small footprint for lobbies, security desks, and data center break areas"
+				},
+				{
+					"name": "Healthy vending",
+					"href": "/our-services/healthy-vending/",
+					"note": "water, zero-sugar drinks, protein snacks, and fresh food for wellness programs"
+				}
+			],
+			"switchReasons": [
+				{
+					"name": "A different vendor in every building",
+					"note": "One account covers every building and floor on your campus, with service visits planned around your badge rules."
+				},
+				{
+					"name": "Empty shelves by Friday",
+					"note": "We restock each location based on its real-time sales, so the busiest floors get stocked more often."
+				},
+				{
+					"name": "No real lunch on campus",
+					"note": "Smart coolers and micro markets carry fresh sandwiches, salads, and meals, so people don't have to drive off campus to eat."
+				},
+				{
+					"name": "Slow repairs",
+					"note": "Local technicians respond to reported issues within 24 hours, including after hours."
+				},
+				{
+					"name": "A contract you can't leave",
+					"note": "No long-term contract is required."
+				}
+			],
+			"faqs": [
+				{
+					"question": "Do you provide corporate office vending in Plano, TX?",
+					"answer": "Yes. We place micro markets, smart coolers, vending machines, and coffee service in Plano offices, including Legacy West, Legacy Business Park, and Downtown Plano. Every machine takes cards, mobile wallets, and tap-to-pay."
+				},
+				{
+					"question": "We share our building with other tenants. Can we still get free vending?",
+					"answer": "Yes, if total foot traffic at the location, employees and visitors combined, is at least 50 people. A shared break room or lobby counts everyone who uses it. Your building manager approves where the equipment goes."
+				},
+				{
+					"question": "Is office coffee free in Plano?",
+					"answer": "Installing the coffee machine is free. Coffee, tea, water, and supplies are billed based on what your office uses, and there is no long-term contract."
+				},
+				{
+					"question": "Do you serve hospitals in Plano?",
+					"answer": "Yes. Hospital break rooms, waiting areas, and lobbies need food at every hour. Smart coolers and micro markets are open 24/7 and take cards and tap-to-pay, and we plan service visits around hospital access rules."
+				}
+			],
+			"photos": [
+				"office-smart-fridge.webp",
+				"micro-market-stations.jpg"
+			]
+		},
+		"guide": {
+			"title": "Plano, TX Office Vending for Legacy West & Corporate Campuses",
+			"description": "Office vending in Plano, TX for Legacy West, the new AT&T headquarters, data centers, and hospitals: free smart coolers, micro markets, and coffee. No contract.",
+			"heading": "Plano Corporate Campuses, Data Centers, and Hospitals",
+			"summary": "Most of Plano's office workers are on large headquarters campuses in Legacy West and Legacy Business Park, where leaving a badge-controlled campus for lunch takes real time. Data centers and hospitals add crews who work at every hour. Each one needs food close by.",
+			"sections": [
+				{
+					"heading": "Corporate Campus Vending in Legacy West",
+					"eyebrow": "Legacy West",
+					"photo": "office-lounge.png",
+					"paragraphs": [
+						"Toyota Motor North America opened its headquarters in Plano in July 2017: a 100-acre, seven-building campus with jobs for up to 4,000 team members. About 13,000 people work at JPMorganChase's Plano campus in Legacy West, its largest group of workers in North Texas. Liberty Mutual's Legacy West campus was built for about 5,000 employees."
+					],
+					"need": "Thousands of people on one campus means a lunch rush in every building. A micro market in each building, with smart coolers on the busiest floors, spreads out the rush and keeps people on site. See <a href=\"/industries-we-serve/corporate-offices/\">corporate office vending</a> and how to plan a <a href=\"/blog/return-to-office-break-room/\">return-to-office break room</a>."
+				},
+				{
+					"heading": "Vending for Legacy Business Park and the New AT&T HQ",
+					"eyebrow": "Legacy Business Park",
+					"photo": "lobby-smart-vending.jpg",
+					"paragraphs": [
+						"AT&T announced in January 2026 that it will move its global headquarters to Plano. The $1.3 billion, 54-acre campus will replace the former EDS campus at 5400 Legacy Drive, with partial move-in as early as the second half of 2028 and a goal of 10,000 employees over the next decade. JCPenney and Frito-Lay also have campuses in the park, and Stream Data Centers broke ground on a 145,000-square-foot data center there."
+					],
+					"need": "Data center crews work in shifts behind strict access rules, often with no cafeteria nearby. A smart cooler inside the secure area gives every shift sandwiches, meals, and drinks without leaving the building. See <a href=\"/industries-we-serve/data-center/\">data center vending</a> and our guide to <a href=\"/blog/data-center-break-room/\">data center break rooms</a>."
+				},
+				{
+					"heading": "Hospital Vending in Plano",
+					"eyebrow": "Plano hospitals",
+					"photo": "waiting-area-vending.png",
+					"paragraphs": [
+						"Medical City Plano is a 603-bed hospital and has been a Level I trauma center since 2017. Children's Medical Center Plano is at 7601 Preston Road, and Texas Health Plano is at 6200 W Parker Road."
+					],
+					"need": "Night-shift nurses, families in waiting rooms, and visitors at all hours need more than a snack machine. Cashless smart coolers and micro markets with fresh food are open around the clock. See <a href=\"/industries-we-serve/hospitals/\">hospital vending</a> and our guide to <a href=\"/blog/dallas-healthcare-vending-services/\">healthcare vending in Dallas</a>."
+				}
+			],
+			"faqs": []
+		}
 	},
 	{
 		"slug": "irving",
