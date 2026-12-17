@@ -1275,7 +1275,8 @@ export const cities: City[] = [
 			"royse-city",
 			"forney",
 			"dallas",
-			"garland"
+			"garland",
+			"mesquite"
 		],
 		"photos": [
 			"full-line-vending.jpeg",
@@ -1444,7 +1445,8 @@ export const cities: City[] = [
 			"kaufman",
 			"royse-city",
 			"rowlett",
-			"dallas"
+			"dallas",
+			"mesquite"
 		],
 		"photos": [
 			"warehouse-cafeteria.avif",
@@ -2667,7 +2669,8 @@ export const cities: City[] = [
 			"richardson",
 			"dallas",
 			"wylie",
-			"north-dallas"
+			"north-dallas",
+			"mesquite"
 		],
 		"photos": [
 			"warehouse-supervisors-clipboard.webp",
@@ -3629,6 +3632,190 @@ export const cities: City[] = [
 						"Texas Health Huguley Hospital, a 356-bed hospital on the South Freeway, is a joint venture of Texas Health Resources and AdventHealth. A $73 million expansion announced in 2021 added a patient tower of more than 108,000 square feet and a larger emergency room."
 					],
 					"need": "Nurses, doctors, and support staff work around the clock, and visitors wait for hours. Smart coolers and micro markets give them fresh food at any hour. See <a href=\"/industries-we-serve/hospitals/\">hospital vending</a>."
+				}
+			],
+			"faqs": []
+		}
+	},
+	{
+		"slug": "mesquite",
+		"name": "Mesquite",
+		"region": "East of Dallas",
+		"county": "Dallas County, with a small part in Kaufman County",
+		"highways": "I-30, I-635, I-20, and US-80",
+		"about": [
+			"Mesquite sits east of Dallas where I-30, I-635, I-20, and US-80 meet, and it had 150,108 residents in 2020. That highway access made it a distribution town: UPS has run its Customer Center here since 1983 and is the city's largest private-sector employer, FedEx Ground opened a DFW hub in Mesquite in 2017, and Ashley Furniture runs its Southwest regional fulfillment and distribution center here.",
+			"Manufacturing has grown too. PepsiCo's Mesquite bottling plant has about 1,000 employees, Canadian Solar opened its first U.S. module factory here in 2024, and General Dynamics opened an artillery projectile plant the same year. Hubs, plants, and warehouses like these run around the clock, so break rooms need food for every shift, not only lunch."
+		],
+		"businessAreas": [
+			{
+				"name": "I-635 industrial area",
+				"note": "plants and warehouses including the General Dynamics artillery projectile facility"
+			},
+			{
+				"name": "I-20 corridor",
+				"note": "newer industrial parks and large warehouses with access to I-20 and US-80"
+			},
+			{
+				"name": "Town East Mall",
+				"note": "regional shopping mall built in 1971"
+			},
+			{
+				"name": "Dallas College Eastfield Campus",
+				"note": "community college campus in Mesquite"
+			},
+			{
+				"name": "Dallas Regional Medical Center",
+				"note": "202-bed acute care hospital"
+			}
+		],
+		"focus": [
+			"logistics",
+			"warehouses",
+			"manufacturing",
+			"hospitals"
+		],
+		"nearby": [
+			"garland",
+			"rowlett",
+			"forney",
+			"dallas",
+			"desoto"
+		],
+		"photos": [
+			"distribution-breakroom.jpeg",
+			"drink-coolers-kiosk.jpeg",
+			"team-break.jpg",
+			"multi-door-cooler.jpeg",
+			"micro-market-shelving.jpg",
+			"smart-cooler-unlock.jpg"
+		],
+		"faq": {
+			"question": "Our hub sorts packages overnight. Can the night crew buy real food?",
+			"answer": "Yes. Smart coolers and micro markets are open 24/7 and carry sandwiches, meals, and drinks. Real-time monitoring tells us when stock runs low, so the night sort is not left with empty shelves."
+		},
+		"sources": [
+			"https://en.wikipedia.org/wiki/Mesquite,_Texas",
+			"https://www.mesquiteecodev.com/why-mesquite/top-employers",
+			"https://www.mesquiteecodev.com/invest-here/target-industries",
+			"https://www.mesquiteecodev.com/why-mesquite/live-here/healthcare",
+			"https://dallasinnovates.com/illinois-rjw-logistics-group-opens-its-second-large-warehouse-facility-in-mesquite/",
+			"https://www.army.mil/article/276875/army_opens_new_munitions_facility",
+			"https://www.wfaa.com/article/news/national/general-dynamics-factory-mesquite/287-cdf91243-d589-4ad5-8457-a71dd75361b9",
+			"https://www.pv-tech.org/canadian-solar-launches-5gw-topcon-module-assembly-plant-texas/"
+		],
+		"keywordPage": {
+			"title": "Distribution Center and Plant Vending in Mesquite, TX",
+			"description": "Vending machines, smart coolers, and micro markets for Mesquite, TX distribution centers, warehouses, and plants. Free placement, every shift, no contract.",
+			"intro": "Texas Vending puts vending machines, AI smart coolers, and micro markets in Mesquite distribution centers, warehouses, and manufacturing plants along I-635, I-30, and I-20. We plan restocking around your sorts, shifts, and dock times. Equipment, delivery, and setup are free at Mesquite locations with at least 50 people in total foot traffic, counting employees and visitors, and no long-term contract is required.",
+			"equipment": [
+				{
+					"name": "AI smart coolers",
+					"href": "/our-services/ai-smart-cooler/",
+					"note": "sandwiches, meals, and cold drinks behind a tap-to-unlock door, open 24/7 for night sorts and third shift"
+				},
+				{
+					"name": "Micro markets",
+					"href": "/our-services/micro-markets/",
+					"note": "a self-checkout store for hubs and plants with hundreds of people on each shift"
+				},
+				{
+					"name": "Snack and drink vending machines",
+					"href": "/our-services/vending-machine/",
+					"note": "a small footprint for dock break areas, driver lounges, and guard shacks"
+				},
+				{
+					"name": "Office coffee and water",
+					"href": "/our-services/coffee-water/",
+					"note": "machine installation is free; coffee, tea, water, and supplies are billed"
+				},
+				{
+					"name": "Vending repair and moving",
+					"href": "/our-services/vending-repair/",
+					"note": "we fix and move machines across Mesquite, including machines another company supplied"
+				}
+			],
+			"switchReasons": [
+				{
+					"name": "Nothing left after peak season",
+					"note": "Real-time monitoring shows us what is selling, so we stock more when your volume and headcount go up."
+				},
+				{
+					"name": "Machines down for days",
+					"note": "Local technicians respond to reported issues within 24 hours, including after hours."
+				},
+				{
+					"name": "Cash-only machines",
+					"note": "Every machine takes cards, mobile wallets, and tap-to-pay."
+				},
+				{
+					"name": "Chips and soda, but no meal",
+					"note": "Smart coolers and micro markets add fresh sandwiches and meals for crews who cannot leave the site on a short break."
+				},
+				{
+					"name": "A contract you can't leave",
+					"note": "No long-term contract is required."
+				}
+			],
+			"faqs": [
+				{
+					"question": "Do you provide vending for distribution centers in Mesquite, TX?",
+					"answer": "Yes. We place vending machines, smart coolers, and micro markets in Mesquite distribution centers, sort hubs, and warehouses along I-635, I-30, and I-20. Restocking is planned around your sorts and dock times."
+				},
+				{
+					"question": "Can you add more machines when we hire for peak season?",
+					"answer": "Yes. Tell us when your headcount will go up. We can add equipment or restock more often during peak, and real-time monitoring shows us what sells out first."
+				},
+				{
+					"question": "Do you serve manufacturing plants with security or safety rules?",
+					"answer": "Yes. We place equipment in break areas away from the production floor and follow your site's safety, badge, and visitor rules on every service visit."
+				},
+				{
+					"question": "Our machines came from another vendor. Can you service them?",
+					"answer": "Yes. Texas Vending repairs vending machines, smart coolers, and coffee machines no matter who supplied them, or we can replace them at a qualifying site."
+				},
+				{
+					"question": "How do I get free vending machines in Mesquite?",
+					"answer": "Tell us about your location and headcount. We walk the site, confirm whether it qualifies, and recommend the right equipment. At a qualifying Mesquite location with at least 50 people in total foot traffic, the machines, delivery, setup, and service cost nothing."
+				}
+			],
+			"photos": [
+				"full-line-vending.jpeg",
+				"technician-vending.jpg"
+			]
+		},
+		"guide": {
+			"title": "Mesquite, TX Vending for Distribution Centers & Plants",
+			"description": "Vending machines, smart coolers, and micro markets for Mesquite, TX distribution centers, warehouses, and plants. Free placement, every shift, no contract.",
+			"heading": "Mesquite Distribution Centers, Plants, and Hospitals",
+			"summary": "Four highways meet in Mesquite, and that made it a home for parcel hubs and distribution centers. In 2024, two large new plants joined them. Both run shifts around the clock.",
+			"sections": [
+				{
+					"heading": "Distribution Center Vending in Mesquite",
+					"eyebrow": "Parcel hubs and distribution",
+					"photo": "warehouse-cafeteria.avif",
+					"paragraphs": [
+						"UPS has about 2,300 employees at its Mesquite Customer Center, and FedEx Ground opened a DFW hub here in 2017. Ashley Furniture's Southwest regional fulfillment and distribution center, one of 15 global locations, has about 785 employees. In June 2024, RJW Logistics Group opened a second Mesquite warehouse: 649,398 square feet at 2200 Barry Road, with about 200 workers."
+					],
+					"need": "Sorters, loaders, and drivers work early, late, and overnight, often with short breaks. A smart cooler or micro market near the dock gives them a meal without leaving the site. See <a href=\"/industries-we-serve/logistics/\">logistics vending</a> and <a href=\"/industries-we-serve/warehouses/\">warehouse vending</a>."
+				},
+				{
+					"heading": "Vending for Mesquite Manufacturing Plants",
+					"eyebrow": "Manufacturing",
+					"photo": "plant-manager-vending.png",
+					"paragraphs": [
+						"PepsiCo's Mesquite bottling plant has about 1,000 employees. Canadian Solar opened its first U.S. factory here in June 2024, a 5-gigawatt solar module plant announced with about 1,500 jobs. The Army and General Dynamics opened a plant of more than 440,000 square feet near I-635 in May 2024 to make 155mm artillery projectile parts."
+					],
+					"need": "Plant crews need food that fits a 30-minute break, kept in break areas away from the production floor, and service visits that follow your security and safety rules. See <a href=\"/industries-we-serve/manufacturing-facilities/\">manufacturing vending</a> and our <a href=\"/blog/night-shift-break-room-food/\">night shift break room guide</a>."
+				},
+				{
+					"heading": "Hospital Vending in Mesquite",
+					"eyebrow": "Health care",
+					"photo": "waiting-area-vending.png",
+					"paragraphs": [
+						"Dallas Regional Medical Center is a 202-bed acute care hospital run by Prime Healthcare. Mesquite Specialty Hospital, nearby, provides long-term acute care."
+					],
+					"need": "Nurses, patients' families, and visitors need food at every hour. Cashless smart coolers and micro markets with fresh food are open around the clock. See <a href=\"/industries-we-serve/hospitals/\">hospital vending</a>."
 				}
 			],
 			"faqs": []
