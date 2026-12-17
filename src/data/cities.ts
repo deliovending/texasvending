@@ -46,6 +46,8 @@ export interface City {
 		/** Problems that make businesses switch vendors, and how we handle each */
 		switchReasons: { name: string; note: string }[];
 		faqs: { question: string; answer: string }[];
+		/** Question answered right below the hero, before the rest of the page */
+		quickAnswer?: { question: string; answer: string };
 		/** Two photo file names in src/assets/cities/, for the equipment and switching sections */
 		photos: [string, string];
 	};
@@ -1229,7 +1231,88 @@ export const cities: City[] = [
 		"sources": [
 			"https://en.wikipedia.org/wiki/Allen,_Texas",
 			"https://www.tradeandindustrydev.com/region/texas/tx-allen-econ-dev-corp-sees-new-commercial-16973"
-		]
+		],
+		"seoTitle": "How to Get an Office Vending Machine in Allen, TX",
+		"keywordPage": {
+			"title": "How to Get a Vending Machine for My Office in Allen, Texas",
+			"description": "Texas Vending provides free vending machines, AI smart coolers, and micro markets for Allen, TX offices. Free placement at 50+ people, no long-term contract.",
+			"intro": "Texas Vending provides free vending machines, AI smart coolers, and micro markets for offices in Allen, Texas: tell us your address and headcount, we walk the site, and we install, stock, and service the equipment at no cost. Your office qualifies with at least 50 people in total foot traffic, counting employees and visitors, and no long-term contract is required. Coffee machine installation is free too; coffee and supplies are billed.",
+			"quickAnswer": {
+				"question": "Are there smart vending machines in Allen, TX?",
+				"answer": "Yes. Texas Vending places AI smart coolers in Allen offices and workplaces. A smart cooler is a self-service fridge that unlocks with a tap of a card or phone, lets people grab fresh meals and drinks, and charges them automatically when the door closes. It is open 24/7 and free at Allen locations with at least 50 people in total foot traffic."
+			},
+			"equipment": [
+				{
+					"name": "AI smart coolers",
+					"href": "/our-services/ai-smart-cooler/",
+					"note": "sandwiches, salads, meals, and drinks behind a tap-to-unlock door, open 24/7"
+				},
+				{
+					"name": "Micro markets",
+					"href": "/our-services/micro-markets/",
+					"note": "a self-checkout store with open shelves and coolers for larger offices"
+				},
+				{
+					"name": "Snack and drink vending machines",
+					"href": "/our-services/vending-machine/",
+					"note": "a small footprint for smaller break rooms, lobbies, and waiting areas"
+				},
+				{
+					"name": "Office coffee and water",
+					"href": "/our-services/coffee-water/",
+					"note": "machine installation is free; coffee, tea, water, and supplies are billed"
+				},
+				{
+					"name": "Healthy vending",
+					"href": "/our-services/healthy-vending/",
+					"note": "water, zero-sugar drinks, protein snacks, and fresh food for wellness programs"
+				}
+			],
+			"switchReasons": [
+				{
+					"name": "Same snacks every week",
+					"note": "We add specific products and brands when there is enough demand, and rotate the mix based on what sells."
+				},
+				{
+					"name": "No real lunch at the office",
+					"note": "Smart coolers and micro markets carry fresh sandwiches, salads, and meals, so people don't have to drive out for lunch."
+				},
+				{
+					"name": "Slow repairs",
+					"note": "Local technicians respond to reported issues within 24 hours, including after hours."
+				},
+				{
+					"name": "Cash-only machines",
+					"note": "Every machine takes cards, mobile wallets, and tap-to-pay."
+				},
+				{
+					"name": "A contract you can't leave",
+					"note": "No long-term contract is required."
+				}
+			],
+			"faqs": [
+				{
+					"question": "How much does an office vending machine cost in Allen?",
+					"answer": "Nothing at a qualifying location. At an Allen office with at least 50 people in total foot traffic, counting employees and visitors, the equipment, delivery, setup, stocking, and service are free. Coffee machine installation is free; coffee, tea, and supplies are billed."
+				},
+				{
+					"question": "What can a smart cooler carry?",
+					"answer": "Sandwiches, wraps, salads, meals, fruit, cold drinks, and snacks. We stock each cooler based on what your team buys and add specific products when there is enough demand."
+				},
+				{
+					"question": "Do you serve offices at Watters Creek and One Bethany?",
+					"answer": "Yes. We place smart coolers, micro markets, vending machines, and coffee service in Allen offices, including Watters Creek, One Bethany, and buildings along US-75 and the Sam Rayburn Tollway. We plan restocking around your building's access rules."
+				},
+				{
+					"question": "Can we have a smart cooler and a coffee machine in the same break room?",
+					"answer": "Yes. We can place a smart cooler for food and drinks and a coffee machine side by side. Both install free at a qualifying location; coffee and supplies are billed."
+				}
+			],
+			"photos": [
+				"smart-cooler-phone.jpg",
+				"office-cafe.jpg"
+			]
+		}
 	},
 	{
 		"slug": "rowlett",

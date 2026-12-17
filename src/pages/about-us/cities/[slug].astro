@@ -104,6 +104,15 @@ const faqs = [
 		text: 'Book a free site visit. We will look at your space and recommend the right equipment for your team. No long-term contract.',
 	}}
 >
+	{
+		keyword?.quickAnswer && (
+			<section id="quick-answer" class="mx-auto max-w-3xl px-4 pt-12">
+				<h2 class="text-3xl uppercase text-slate-900 md:text-4xl">{keyword.quickAnswer.question}</h2>
+				<p class="mt-4 text-lg text-slate-600">{keyword.quickAnswer.answer}</p>
+			</section>
+		)
+	}
+
 	<MediaSection image={first.image} alt={first.alt} heading={`Doing Business in ${areaName}`} eyebrow={city.county}>
 		{city.about.map((paragraph) => <p>{paragraph}</p>)}
 	</MediaSection>
