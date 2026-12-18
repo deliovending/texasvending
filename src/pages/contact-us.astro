@@ -6,8 +6,7 @@ import TrustBar from '../components/TrustBar.astro';
 import MidCTA from '../components/MidCTA.astro';
 import { ADDRESS, EMAIL, PHONE_DISPLAY, PHONE_TEL } from '../consts';
 import { services } from '../data/services';
-import { breadcrumbSchema, localBusinessSchema } from '../lib/schema';
-import { getDefaultOgImage } from '../lib/og';
+import { breadcrumbSchema } from '../lib/schema';
 import driverImage from '../assets/contact/route-driver-restocking.png';
 import coolerImage from '../assets/contact/smart-cooler-install.jpeg';
 
@@ -15,16 +14,15 @@ const footTrafficOptions = ['Under 50 people', '50–100 people', '101–250 peo
 const inputClass =
 	'mt-2 w-full rounded-2xl border border-slate-300 bg-white px-4 py-3 text-slate-900 focus:border-brand focus:ring-2 focus:ring-brand/30 focus:outline-none';
 const labelClass = 'block font-semibold text-slate-900';
-const businessImage = await getDefaultOgImage();
 ---
 
 <BaseLayout
-	title="Contact Texas Vending | DFW"
-	description="Contact Texas Vending for free vending, micro market, and smart cooler placement in Dallas–Fort Worth. Call (469) 304-9509 or book a free site visit."
+	title="Contact Us: Book a Free Site Visit"
+	description="Call (469) 304-9509 or send the form to book a free site visit. We reply by phone or email, and technicians respond to service issues within 24 hours."
 >
 	<SchemaMarkup
 		slot="head"
-		schema={[localBusinessSchema({ image: businessImage }), breadcrumbSchema([{ name: 'Home', url: '/' }, { name: 'Contact Us', url: '/contact-us/' }])]}
+		schema={[breadcrumbSchema([{ name: 'Home', url: '/' }, { name: 'Contact Us', url: '/contact-us/' }])]}
 	/>
 
 	<section class="relative isolate overflow-hidden bg-ink text-white">
