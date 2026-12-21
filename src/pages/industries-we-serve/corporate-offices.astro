@@ -6,6 +6,7 @@ import MidCTA from '../../components/MidCTA.astro';
 import { industries } from '../../data/industries';
 import IndustryCities from '../../components/IndustryCities.astro';
 import { cityFaq, liveIndustryUpdate } from '../../data/industry-updates';
+import { getPublishedPosts } from '../../lib/blog';
 import hero from '../../assets/industries/corporate-offices/office-lounge-vending.png';
 import officeLounge from '../../assets/industries/corporate-offices/office-lounge.png';
 import smartFridge from '../../assets/industries/corporate-offices/office-smart-fridge.webp';
@@ -30,6 +31,11 @@ const faqs = [
 			'Yes. Subsidized vending is available on request. The company covers part of the price, so employees pay less at the machine or market.',
 	},
 	{
+		question: 'Should our office rent, buy, or use a full-service vending company?',
+		answer:
+			'Texas Vending does not rent or sell machines. We offer full service: we own, stock, and service the equipment at no cost to offices with at least 50 people in total foot traffic. Smaller offices can set up service with a minimum monthly sales amount or a company subsidy. Contact us for the terms at your location.',
+	},
+	{
 		question: 'Can employees request specific products?',
 		answer:
 			'Yes. We track what sells and listen to requests. Specific products and brands are added when there is enough demand.',
@@ -42,6 +48,8 @@ const faqs = [
 ];
 
 const update = liveIndustryUpdate('offices');
+// Link the rent-vs-buy guide only once it is live (the daily scheduled build turns this on)
+const rentBuyGuideLive = (await getPublishedPosts()).some((post) => post.id === 'rent-buy-or-full-service-vending');
 ---
 
 <ServiceLayout
@@ -133,6 +141,18 @@ const update = liveIndustryUpdate('offices');
 		<p>
 			Coffee often matters most. We install the machine at no cost, and you pay for the coffee, tea, and supplies you
 			use. Pick from Starbucks, Ellis Coffee, or Rooted Grounds Coffee Co. based on what your team likes.
+		</p>
+		<h3>Rent, Buy, or Full-Service?</h3>
+		<p>
+			Renting or buying a machine leaves your team ordering product, stocking, pricing, and calling for repairs. With
+			full service, we own the equipment and handle all of that. Texas Vending does not rent or sell machines: offices
+			with at least 50 people in total foot traffic get the equipment and service at no cost, and smaller offices can
+			set up service with a minimum monthly sales amount or a company subsidy. <a href="/contact-us/">Ask us</a> for
+			the terms at your location.{rentBuyGuideLive && (
+				<Fragment>
+					{' '}Our guide to <a href="/blog/rent-buy-or-full-service-vending/">renting, buying, or full-service vending</a> compares all three.
+				</Fragment>
+			)}
 		</p>
 		<p>
 			We serve office corridors across Dallas–Fort Worth, including the Dallas North Tollway and I-635 frontage in <a href="/about-us/cities/farmers-branch/">Farmers Branch</a>. Switching from another provider? Our <a href="/blog/vending-contract-checklist/">vending contract checklist</a> shows what to look for before you sign.
