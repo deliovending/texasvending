@@ -1539,6 +1539,55 @@ export const cities: City[] = [
 			"phone-pay-vending.jpg",
 			"full-line-vending.jpeg"
 		],
+		"guide": {
+			"title": "Forney, TX Warehouse & Distribution Center Vending",
+			"description": "Vending machines, smart coolers, and micro markets for Forney, TX fulfillment centers, plants, and schools on US-80. Free placement, no long-term contract.",
+			"heading": "Forney Fulfillment Centers, Plants, and Health Care",
+			"summary": "Most of Forney's big employers sit along US-80 in the 2,000-acre Gateway development and nearby business parks. Since 2020, fulfillment centers have filled in around them, and a new Texas Health hospital is under construction.",
+			"sections": [
+				{
+					"heading": "Fulfillment Center Vending in Forney",
+					"eyebrow": "Distribution and e-commerce",
+					"photo": "warehouse-smart-vending.webp",
+					"paragraphs": [
+						"In 2020, Amazon announced a fulfillment center of about 1 million square feet in Forney for oversized items such as patio furniture and rugs, with more than 500 full-time jobs, plus a 200,000-square-foot delivery station. Goodyear's 1.2-million-square-foot distribution center has about 160 full-time employees. Hayes Co. leased all 712,900 square feet of Gateway East Trade Center in 2022. Barrett Distribution Centers opened a fulfillment center of more than 500,000 square feet at 13991 US-80 in March 2024, and RJW Logistics Group opened a 512,223-square-foot warehouse in February 2026, with about 200 jobs expected."
+					],
+					"need": "Pickers in buildings this size can be several minutes from the break room. Smart coolers or a micro market near each break area, restocked from real-time sales, keep food close through peak season. See <a href=\"/industries-we-serve/logistics/\">logistics vending</a>."
+				},
+				{
+					"heading": "Vending for Forney Manufacturers",
+					"eyebrow": "Manufacturing",
+					"photo": "industrial-yard-supervisors.webp",
+					"paragraphs": [
+						"ABOX Packaging moved its headquarters to Forney in 2016. It makes folding cartons and rigid boxes in 170,000 square feet of production, office, and warehouse space, with well over 100 employees. Smurfit Westrock's Forney Coated Products plant at 855 E. US-80 makes wax-coated paper and board. The Forney EDC also lists Aircraft Ducting Repair, which repairs aerospace parts, and Dal-Bac, a coating and flame lamination company."
+					],
+					"need": "Smaller plants often share one break room between production and office staff. A full-line machine with snacks, drinks, and fresh food covers both, with cashless payment. See <a href=\"/industries-we-serve/manufacturing-facilities/\">manufacturing vending</a>."
+				},
+				{
+					"heading": "Hospital, ER, and School Break Rooms in Forney",
+					"eyebrow": "Health care and education",
+					"photo": "micro-market-fresh.png",
+					"paragraphs": [
+						"Texas Health Resources is building Texas Health Forney Hospital at 12800 Reeder Road: 64 beds, a 17-room emergency department, labor and delivery, and a NICU, with an 80,000-square-foot medical office building. It is expected to open in fall 2027. Baylor Scott & White already runs a 24-hour freestanding emergency center at 757 E. US-80. Forney ISD had 16,962 students and about 1,155 full-time teachers in 2023–24."
+					],
+					"need": "ER staff work around the clock, and teachers get short breaks. A smart cooler in a staff lounge sells meals and drinks at any hour, with no cash. See <a href=\"/industries-we-serve/hospitals/\">hospital vending</a> and <a href=\"/industries-we-serve/education/\">education vending</a>."
+				}
+			],
+			"faqs": [
+				{
+					"question": "We're opening a medical office near the new Texas Health Forney campus. Can vending be ready when we open?",
+					"answer": "Yes. Book a site visit before you open. We walk the space, confirm it qualifies, and plan the install around your opening date. Placement is free with at least 50 people in total foot traffic, counting employees and visitors."
+				},
+				{
+					"question": "Can Forney ISD campuses get vending for staff break rooms?",
+					"answer": "Yes. We place vending machines and smart coolers in staff lounges. Food sold to students during the school day must meet the USDA Smart Snacks standards, so we plan student-facing machines separately."
+				},
+				{
+					"question": "Our Forney warehouse is over 1 million square feet. How many machines do we need?",
+					"answer": "It depends on how many break areas you have and how far crews walk. We walk the site and recommend where each machine, smart cooler, or micro market should go, so no one has to cross the whole building on a short break."
+				}
+			]
+		},
 		"faq": {
 			"question": "Can you service a distribution center in Forney's Gateway area without disrupting dock schedules?",
 			"answer": "Yes. We plan service visits around shifts, docks, and badge rules. Real-time monitoring tells us what needs restocking before the visit."
@@ -1546,7 +1595,18 @@ export const cities: City[] = [
 		"sources": [
 			"https://en.wikipedia.org/wiki/Forney,_Texas",
 			"https://forneytexasedc.org/sectors/logistics",
-			"https://forneytexasedc.org/properties-and-projects/industrial-and-commercial"
+			"https://forneytexasedc.org/properties-and-projects/industrial-and-commercial",
+			"https://press.aboutamazon.com/news-releases/news-release-details/amazon-announces-new-fulfillment-center-and-delivery-station",
+			"https://www.barrettdistribution.com/barrett-distribution-centers-unveils-its-second-dallas-fulfillment-center",
+			"https://dallasinnovates.com/rjw-logistics-group-opens-its-third-dallas-area-warehouse-in-forney/",
+			"https://rebusinessonline.com/paladin-partners-negotiates-712900-sf-industrial-lease-in-forney-texas/",
+			"https://forneytexasedc.org/advantages/success-stories/abox-packaging",
+			"https://forneytexasedc.org/sectors/advanced-manufacturing",
+			"https://www.us.smurfitwestrock.com/locations/united-states/smurfit-kappa-forney-coated-products",
+			"https://www.texashealth.org/forney",
+			"https://forneytexasedc.org/advantages/community/healthcare",
+			"https://www.bswhealth.com/locations/emergency-room/forney-center",
+			"https://dv-prod.texastribune.org/districts/forney-isd/"
 		]
 	},
 	{
@@ -1726,6 +1786,55 @@ export const cities: City[] = [
 			"coffee-station.jpg",
 			"micro-market-breakroom.jpeg"
 		],
+		"guide": {
+			"title": "Bedford, TX Vending for Hospitals, Offices & Schools",
+			"description": "Vending machines, smart coolers, and micro markets for Bedford, TX hospitals, medical offices, insurers, and schools. Free placement, no long-term contract.",
+			"heading": "Bedford Health Care, Office, and School Employers",
+			"summary": "Bedford is about 98% built out, and its biggest employers are health care, insurance, and the school district. The city's 2023 annual financial report counted about 30,000 jobs in Bedford.",
+			"sections": [
+				{
+					"heading": "Hospital and Medical Office Vending in Bedford",
+					"eyebrow": "Health care",
+					"photo": "waiting-area-vending.png",
+					"paragraphs": [
+						"Texas Health Harris Methodist Hospital Hurst-Euless-Bedford, at 1600 Hospital Parkway, had 1,480 employees in 2023, according to the city's annual financial report. It is a Level III trauma center, with eight operating rooms after a 2020 surgery expansion. Carter BloodCare, at 2205 SH-121 South, had 961 employees in 2023 and serves more than 225 hospitals across more than 55 counties. Bedford Wellness & Rehab had 150 employees."
+					],
+					"need": "The hospital has its own café, but clinics, labs, and medical offices nearby usually don't. A smart cooler in the staff lounge gives night and weekend staff fresh meals without leaving the building. See <a href=\"/industries-we-serve/hospitals/\">hospital vending</a>."
+				},
+				{
+					"heading": "Office Vending Along Airport Freeway",
+					"eyebrow": "Offices",
+					"photo": "office-breakroom-coolers.png",
+					"paragraphs": [
+						"State National Companies, a specialty insurer owned by Markel since 2017, had 559 employees in Bedford in 2023, up from 350 in 2014. Daystar Television Network, founded in 1993, has its headquarters here, with 296 employees. In January 2024, the United Football League leased 19,768 square feet of office space for two of its teams. Rock Island Auction Company turned a vacant 89,000-square-foot big-box store at 3600 Harwood Road into an auction venue in December 2023."
+					],
+					"need": "Office teams want coffee and fresh food, not only snacks. Coffee machine installation is free, with coffee and supplies billed, and smart coolers carry sandwiches, salads, and breakfast items. See <a href=\"/industries-we-serve/corporate-offices/\">corporate office vending</a>."
+				},
+				{
+					"heading": "School and City Break Rooms in Bedford",
+					"eyebrow": "Education and public",
+					"photo": "drink-coolers-snacks.webp",
+					"paragraphs": [
+						"Hurst-Euless-Bedford ISD had 796 employees in Bedford in 2023. Its Central Drive campus holds the district administration building, the Buinger CTE Academy, the Transition Center, and 12,000-seat Pennington Field. The City of Bedford had 357 employees, and Bedford is also home to two junior highs and six elementary schools."
+					],
+					"need": "School staff take short breaks between classes, and food sold to students during the school day must meet the USDA Smart Snacks standards. Staff lounges and administration buildings are a good fit for smart coolers. See <a href=\"/industries-we-serve/education/\">education vending</a>."
+				}
+			],
+			"faqs": [
+				{
+					"question": "Can you restock a medical office or lab near Hospital Parkway without going through patient areas?",
+					"answer": "We walk the site first and agree on the route and the best times for service visits. Visits are then planned around your building's hours and access rules."
+				},
+				{
+					"question": "Can HEB ISD or City of Bedford buildings get vending?",
+					"answer": "Yes. We place vending machines and smart coolers in staff lounges and administration buildings. Food sold to students during the school day must meet the USDA Smart Snacks standards, so we plan student-facing machines separately."
+				},
+				{
+					"question": "We're a small office along SH-183. Do we qualify for free vending?",
+					"answer": "Placement is free with at least 50 people in total foot traffic, counting employees and visitors. Smaller offices can set up service with a minimum monthly sales amount or a company subsidy, so contact us for the terms."
+				}
+			]
+		},
 		"faq": {
 			"question": "The hospital cafeteria near us closes overnight. What can our night staff in Bedford buy?",
 			"answer": "Our micro markets are open around the clock with sandwiches, wraps, salads, meals, and breakfast items, and we restock based on real-time sales."
@@ -1737,7 +1846,15 @@ export const cities: City[] = [
 			"https://www.guidestar.org/profile/75-1035606",
 			"https://hoodline.com/2026/07/sprouts-sweets-and-new-homes-set-to-shake-up-bedford-s-airport-freeway-corner/",
 			"https://citybudgets.tarrantcounty.com/flipbook/CityBudgets/2024/Bedford/files/basic-html/page329.html",
-			"https://txreproperties.com/location/1600-airport-freeway/"
+			"https://txreproperties.com/location/1600-airport-freeway/",
+			"https://www.bedfordtx.gov/DocumentCenter/View/9787",
+			"https://www.texashealth.org/heb/pages/default.aspx",
+			"https://www.texashealth.org/Newsroom/News-Releases/2020/Hospital-Enhancing-and-Expanding-Patient-Care",
+			"https://www.carterbloodcare.org/who-we-are/service/",
+			"https://www.markel.com/about-us/news-and-press/markel-completes-acquisition-of-state-national-7831",
+			"https://en.wikipedia.org/wiki/Daystar_Television_Network",
+			"https://rebusinessonline.com/?p=390027",
+			"https://en.wikipedia.org/wiki/List_of_schools_of_the_Hurst-Euless-Bedford_Independent_School_District"
 		]
 	},
 	{
@@ -2587,7 +2704,7 @@ export const cities: City[] = [
 		"county": "Tarrant County, with small areas in Denton County",
 		"highways": "SH-114, SH-26, Southlake Boulevard (FM 1709), and Davis Boulevard (FM 1938)",
 		"about": [
-			"Southlake's business base is corporate offices. The Solana business park on SH-114 holds Sabre's headquarters on Sabre Drive, and Charles Schwab tops the city's latest list of largest employers. Carroll ISD, Verizon Wireless, Keller Williams, and Gateway Church are other large employers.",
+			"Southlake's business base is corporate offices. The Solana business park on SH-114 holds Sabre's headquarters on Sabre Drive. Sabre is the city's largest employer, and Charles Schwab runs a large campus next to Solana. Carroll ISD, Verizon Wireless, Keller Williams, and Gateway Church are other large employers.",
 			"Southlake Town Square and Southlake Boulevard add shops, restaurants, and medical offices, including Texas Health Harris Methodist Hospital Southlake. Office teams here tend to want good coffee and fresh food, not only snacks. Coffee machine installation is free, with consumables paid, and smart coolers stocked with sandwiches, salads, and breakfast items unlock with a tap and charge automatically."
 		],
 		"businessAreas": [
@@ -2632,6 +2749,55 @@ export const cities: City[] = [
 			"smart-coolers-kitchen.jpeg",
 			"micro-market-coffee.jpg"
 		],
+		"guide": {
+			"title": "Southlake, TX Corporate Office Vending on SH-114",
+			"description": "Vending, smart coolers, micro markets, and coffee for Southlake, TX corporate campuses, hospitals, and schools on SH-114. Free placement, no contract.",
+			"heading": "Southlake Headquarters, Hospitals, and Schools",
+			"summary": "Southlake's daytime workforce reached 16,206 in 2024, up 26% since 2015, according to the city's audit. Most of those jobs are on corporate campuses along SH-114, at two hospitals, and in Carroll ISD.",
+			"sections": [
+				{
+					"heading": "Corporate Campus Vending in Southlake",
+					"eyebrow": "Headquarters and offices",
+					"photo": "office-campus.jpeg",
+					"paragraphs": [
+						"Sabre is Southlake's largest employer, with 2,404 employees in the city's latest audit. Its campus covers 475,000 square feet in two buildings, and Sabre leases all of the 265,000-square-foot Building A. Charles Schwab's campus at 3000 Schwab Lane opened in January 2018 as TD Ameritrade's regional center, with more than 300,000 square feet on 78 acres next to Solana. Landmark Structures moved its U.S. headquarters to 3120 Sabre Drive in November 2025, and Verizon's campus at 500 W. Dove Road added data center buildings approved in 2022."
+					],
+					"need": "Corporate campuses often have badge-controlled floors and several break rooms. We plan service visits around your security desk, and smart coolers on each floor keep coffee and fresh food close. See <a href=\"/industries-we-serve/corporate-offices/\">corporate office vending</a>."
+				},
+				{
+					"heading": "Hospital Vending in Southlake",
+					"eyebrow": "Health care",
+					"photo": "smart-cooler-breakroom.jpeg",
+					"paragraphs": [
+						"Texas Health Southlake, at 1545 E. Southlake Boulevard, is a physician-owned hospital with a 24-hour emergency department and inpatient and outpatient surgery. Methodist Southlake Medical Center, at 421 E. SH-114, is a 54-bed acute care hospital with emergency care, a cardiac cath lab, and robotic surgery. In February 2025, the city approved a three-story, 32,116-square-foot medical office building next to it at 451 E. SH-114."
+					],
+					"need": "Emergency and surgery staff work around the clock. A micro market or smart cooler in a staff area stays open all night with fresh meals, and we plan service visits around your building's rules. See <a href=\"/industries-we-serve/hospitals/\">hospital vending</a>."
+				},
+				{
+					"heading": "School, Retail, and City Break Rooms",
+					"eyebrow": "Education and retail",
+					"photo": "team-lunch.jpg",
+					"paragraphs": [
+						"Carroll ISD is Southlake's second-largest employer, with 11 schools and about 8,100 students. Southlake Town Square, which opened in 1999, holds more than 100 stores and restaurants, a Hilton hotel, and Town Hall, the library, and the municipal court."
+					],
+					"need": "Teachers, store staff, and city employees all take short breaks. Smart coolers fit staff lounges and back rooms, and food sold to students during the school day must meet the USDA Smart Snacks standards. See <a href=\"/industries-we-serve/education/\">education vending</a>."
+				}
+			],
+			"faqs": [
+				{
+					"question": "Can you service break rooms in badge-access offices along SH-114?",
+					"answer": "Yes. We plan service visits around your security desk, badge rules, and building hours. Real-time monitoring shows what each break room needs before we arrive."
+				},
+				{
+					"question": "Our clinic near Methodist Southlake or Texas Health Southlake has 24-hour staff. Can a smart cooler serve them?",
+					"answer": "Yes. Smart coolers unlock with a tap and charge automatically, so night staff can buy fresh meals at any hour. Local technicians respond to reported issues within 24 hours, including after hours."
+				},
+				{
+					"question": "Can a Southlake Town Square store or restaurant get a machine for its staff?",
+					"answer": "Placement is free with at least 50 people in total foot traffic, counting employees and visitors. Smaller teams can set up service with a minimum monthly sales amount or a company subsidy, so contact us for the terms."
+				}
+			]
+		},
 		"faq": {
 			"question": "Our office near SH-114 wants a coffee setup along with snacks. How does coffee work?",
 			"answer": "We install the coffee machine free of charge. You pay only for the coffee and other consumables."
@@ -2643,7 +2809,17 @@ export const cities: City[] = [
 			"https://www.connectcre.com/stories/jv-acquires-sabre-hq-building-in-southlake/",
 			"https://communityimpact.com/grapevine-colleyville-southlake/healthcare/guide-hospitals-urgent-care-facilities-grapevine-colleyville-southlake/",
 			"https://mysouthlakenews.com/explorer-pipeline-to-construct-a-new-fuel-storage-facility-tank/",
-			"https://wfaa.com/article/news/southlake-mega-church-debuts-massive-new-home/287-338194908"
+			"https://wfaa.com/article/news/southlake-mega-church-debuts-massive-new-home/287-338194908",
+			"https://mysouthlakenews.com/southlake-receives-clean-audit-following-independent-review/",
+			"https://rebusinessonline.com/cawley-partners-staubach-capital-acquire-475000-sf-sabre-global-corporate-offices-in-southlake/",
+			"https://communityimpact.com/grapevine-colleyville-southlake/news/td-ameritrade-southlake-campus-opens-doors/",
+			"https://markets.financialcontent.com/fourptsmedia.kutv/article/gnwcq-2025-11-12-landmark-structures-relocates-us-headquarters-to-larger-southlake-office-to-accommodate-growth",
+			"https://communityimpact.com/dallas-fort-worth/grapevine-colleyville-southlake/city-county/2022/03/01/southlake-verizon-facility-expands-with-data-center-operations-building",
+			"https://www.texashealth.org/locations/texas-health-southlake",
+			"https://www.methodisthealthsystem.org/careers/locations/methodist-southlake-medical-center",
+			"https://communityimpact.com/dallas-fort-worth/grapevine-colleyville-southlake/development/2025/02/11/3-story-medical-office-building-to-be-built-in-southlake",
+			"https://communityimpact.com/dallas-fort-worth/grapevine-colleyville-southlake/education/2025/08/14/gallery-carroll-isd-students-return-to-class-for-2025-26-school-year",
+			"https://en.wikipedia.org/wiki/Southlake_Town_Square"
 		]
 	},
 	{
@@ -2698,6 +2874,55 @@ export const cities: City[] = [
 			"warehouse-worker-break.avif",
 			"micro-market-stations.jpg"
 		],
+		"guide": {
+			"title": "Euless, TX Vending Near DFW Airport",
+			"description": "Vending machines, smart coolers, and micro markets for Euless, TX airport crews, hotels, business parks, and schools. Free placement, no long-term contract.",
+			"heading": "Euless Airport Employers, Hotels, Business Parks, and Schools",
+			"summary": "Part of DFW Airport lies inside Euless, and many of the city's jobs follow airport hours. Hotels line SH-121, small office-warehouse parks fill in along Pipeline Road, and the school district is the largest employer.",
+			"sections": [
+				{
+					"heading": "Airport and Hotel Vending in Euless",
+					"eyebrow": "Airport and hospitality",
+					"photo": "lounge-smart-coolers.png",
+					"paragraphs": [
+						"More than 50,600 people work on DFW Airport, according to a study the airport released in December 2025. Airline caterer LSG Sky Chefs is the second-largest employer in Euless. Hotels serve travelers along SH-121: the Cambria Hotel Euless – DFW Airport South opened in August 2026 with 107 rooms, and the dual-brand Tru by Hilton and Home2 Suites at 2570 SH-121 has 173 rooms."
+					],
+					"need": "Catering and cargo crews work every hour, and hotel staff take breaks between check-ins. A micro market near the front desk can serve guests, with a separate machine in the staff break room. See <a href=\"/industries-we-serve/hospitality/\">hospitality vending</a> and <a href=\"/industries-we-serve/transportation-hubs/\">transportation hub vending</a>."
+				},
+				{
+					"heading": "Business Park and Retail Break Rooms",
+					"eyebrow": "Industrial and commercial",
+					"photo": "distribution-breakroom.jpeg",
+					"paragraphs": [
+						"Euless Industrial Park and newer business parks along Pipeline Road and Regal Parkway hold smaller office-warehouse buildings. In August 2025, military contractor Aero Dynamix renewed its lease on 28,000 square feet in Euless Industrial Park, and Westpark Business Park is building a 23,970-square-foot office-warehouse at 2245 Regal Parkway, due in early 2027. Target, Lowe's, Smyrna Concrete, and Dave & Buster's are among the city's larger employers."
+					],
+					"need": "Some business park tenants have fewer than 50 people. Placement is free at 50 or more in total foot traffic, and smaller sites can set up service with a minimum monthly sales amount or a company subsidy. <a href=\"/contact-us/\">Ask us</a> for the terms at your site."
+				},
+				{
+					"heading": "School and Public Employer Break Rooms",
+					"eyebrow": "Education",
+					"photo": "campus-micro-market.jpg",
+					"paragraphs": [
+						"Hurst-Euless-Bedford ISD is the largest employer in Euless. The district serves 23,215 students on 32 campuses, and Trinity High School, at 500 N. Industrial Boulevard, had 2,710 students in grades 10–12 in 2023–24. The City of Euless and Life Outreach International are also among the largest employers."
+					],
+					"need": "Teachers and staff get short breaks, and food sold to students during the school day must meet the USDA Smart Snacks standards. A smart cooler in a staff lounge serves adults and stays open after hours. See <a href=\"/industries-we-serve/education/\">education vending</a>."
+				}
+			],
+			"faqs": [
+				{
+					"question": "Can a micro market near DFW Airport stay stocked through overnight and weekend shifts?",
+					"answer": "Yes. Micro markets are self-checkout and open around the clock. Real-time monitoring shows what is running low, and we set a restocking schedule that follows your busiest shifts."
+				},
+				{
+					"question": "Our office-warehouse in a Euless business park has fewer than 50 people. Can we still get vending?",
+					"answer": "Yes. Placement is free with at least 50 people in total foot traffic, counting employees and visitors. Smaller sites can set up service with a minimum monthly sales amount or a company subsidy, so contact us for the terms."
+				},
+				{
+					"question": "Can a hotel near DFW Airport have a market for guests and a machine for staff?",
+					"answer": "Yes. We can place a micro market or smart cooler where guests check in and a separate machine in the staff break room. We walk the property first and recommend what fits."
+				}
+			]
+		},
 		"faq": {
 			"question": "Our team near DFW Airport works under badge rules. Can you still service our break room?",
 			"answer": "Yes. We plan service visits around your shifts, docks, and badge rules, and local technicians respond to reported issues within 24 hours, including after hours."
@@ -2709,7 +2934,14 @@ export const cities: City[] = [
 			"https://en.wikipedia.org/wiki/Texas_State_Highway_121",
 			"https://www.jll.com/en-us/newsroom/dallas-area-power-and-lifestyle-center-sells",
 			"https://www.crexi.com/properties/904879/texas-glade-parks-multi-tenant-building",
-			"https://www.crexi.com/properties/2558505/texas-545-ac-frontage-on-industrial-boulevard---euless-tx"
+			"https://www.crexi.com/properties/2558505/texas-545-ac-frontage-on-industrial-boulevard---euless-tx",
+			"https://www.dfwairport.com/dfwnewsroom/study-dfw-airport-now-contributes-usd78-3-billion-annually-to-north-texas/",
+			"https://hoteldive.com/news/choice-hotels-opens-upscale-cambria-properties/827500/",
+			"https://www.hospitalitynet.org/announcement/41004298/euless-welcomes-newest-dual-branded-hotel",
+			"https://www.bisnow.com/dallas-ft-worth/news/deal-sheet/military-contractor-reups-at-euless-industrial-park-the-dfw-deal-sheet-130698",
+			"https://www.tdlr.texas.gov/TABS/Search/Print/TABS2026016965",
+			"https://schools.texastribune.org/districts/hurst-euless-bedford-isd/",
+			"https://en.wikipedia.org/wiki/Trinity_High_School_(Euless,_Texas)"
 		]
 	},
 	{
@@ -4141,6 +4373,55 @@ export const cities: City[] = [
 			"multi-door-cooler.jpeg",
 			"technician-vending.jpg"
 		],
+		"guide": {
+			"title": "Waxahachie, TX Vending for Plants, Warehouses & Hospitals",
+			"description": "Vending machines, smart coolers, and micro markets for Waxahachie, TX plants, distribution centers, hospitals, and schools. Free placement, no contract.",
+			"heading": "Waxahachie Plants, Distribution Centers, and Health Care",
+			"summary": "Waxahachie's big employers sit along I-35E and US-287: glass, building products, and packaging plants, two large distribution centers, and a hospital campus that just grew. Most of them run shifts outside a 9-to-5 day.",
+			"sections": [
+				{
+					"heading": "Vending for Waxahachie Manufacturing Plants",
+					"eyebrow": "Manufacturing",
+					"photo": "plant-manager-vending.png",
+					"paragraphs": [
+						"Cardinal Glass filed for a 75,000-square-foot, $12 million expansion of its plant at 203 Cardinal Road, scheduled for March through October 2026. Lippert runs Plant 241A at 101 Mushroom Road, where crews make vinyl windows, axles, and thermoformed bath products for manufactured housing. Americase is part of the same industrial cluster as Owens Corning, James Hardie, Magnablend, and Dart Container, all within a few miles of each other."
+					],
+					"need": "Shift patterns differ from plant to plant. A plant that starts at 6:30 a.m. needs breakfast items and drinks stocked for the first break, while a plant running nights needs fresh meals after dark. See <a href=\"/industries-we-serve/manufacturing-facilities/\">manufacturing vending</a>."
+				},
+				{
+					"heading": "Distribution Center Vending in Waxahachie",
+					"eyebrow": "Distribution",
+					"photo": "warehouse-supervisors-clipboard.webp",
+					"paragraphs": [
+						"The Walgreens distribution center covers 687,357 square feet, with an automated storage and retrieval system, conveyors, and multi-level pick modules. When Walgreens closes its Houston center in 2026, the Waxahachie center will serve the region on its own. In May 2023, the city announced a 600,000-square-foot Fanatics e-commerce and wholesale fulfillment center with up to 250 jobs, at I-35E and the US-287 Bypass."
+					],
+					"need": "In buildings this long, the break room can be a long walk from the pick line. Smart coolers spread across the floor, restocked from real-time sales, keep food close for every shift. See <a href=\"/industries-we-serve/warehouses/\">warehouse vending</a>."
+				},
+				{
+					"heading": "Hospital, College, and School Break Rooms",
+					"eyebrow": "Health care and education",
+					"photo": "waiting-area-vending.png",
+					"paragraphs": [
+						"Baylor Scott & White Medical Center – Waxahachie finished a $240 million, six-story inpatient building in 2026. It raised the hospital from 140 to 199 licensed beds and added an ICU, a surgery department, and a larger emergency department. Waxahachie ISD runs 13 campuses: eight elementary, three middle, and two high schools. Navarro College's Waxahachie campus is at 1900 John Arden Drive, and Nelson University, renamed from SAGU in August 2024, has about 2,000 students on a 70-acre campus."
+					],
+					"need": "Hospital staff and visitors need food when the cafeteria is closed, and teachers have short breaks between classes. A smart cooler in a staff lounge or waiting area takes cards and phones at any hour. See <a href=\"/industries-we-serve/hospitals/\">hospital vending</a> and, for anything students can reach, our <a href=\"/blog/smart-snacks-school-vending-texas/\">Smart Snacks guide</a>."
+				}
+			],
+			"faqs": [
+				{
+					"question": "Can you stock the break room at a Waxahachie plant whose first shift starts at 6:30 a.m.?",
+					"answer": "Yes. We set a restocking schedule for your plant and plan visits around your shifts, so breakfast items and drinks are ready for the first break. Real-time monitoring shows what sells, so the mix follows what your crews buy."
+				},
+				{
+					"question": "We run a large distribution center near I-35E and the US-287 Bypass. Can one micro market keep up with several shifts?",
+					"answer": "It depends on your headcount and how far crews walk. We walk the building and may recommend a micro market in the main break room plus smart coolers closer to the floor. Every option is cashless and open around the clock."
+				},
+				{
+					"question": "Can you serve night staff and visitors at a Waxahachie hospital or clinic?",
+					"answer": "Yes. Smart coolers and micro markets stay open around the clock with fresh meals, snacks, and drinks. Local technicians respond to reported issues within 24 hours, including after hours."
+				}
+			]
+		},
 		"faq": {
 			"question": "Can you take over service for the vending machines already in our Waxahachie plant?",
 			"answer": "Yes. We repair and move machines from any supplier, and local technicians respond to reported service issues within 24 hours, including after hours."
@@ -4148,7 +4429,14 @@ export const cities: City[] = [
 		"sources": [
 			"https://en.wikipedia.org/wiki/Waxahachie,_Texas",
 			"https://www.korteco.com/construction-projects/walgreens-distribution-center-waxahachie/",
-			"https://ahd.com/free_profile/450372/Baylor_Scott___White_Medical_Center_-_Waxahachie/Waxahachie/Texas"
+			"https://ahd.com/free_profile/450372/Baylor_Scott___White_Medical_Center_-_Waxahachie/Waxahachie/Texas",
+			"https://www.tdlr.texas.gov/TABS/Search/Print/TABS2026010367",
+			"https://corporate.lippert.com/about/locations/us/tx/waxahachie/lippert-241a",
+			"https://www.supplychaindive.com/news/walgreens-layoff-texas-distribution-center-159-employees/812882/",
+			"https://texasedc.org/news/member-news/2023-05-23/a6358b39-cf19-4259-ac5c-637c9e2b5ede",
+			"https://rebusinessonline.com/baylor-scott-white-provides-updates-on-240m-healthcare-expansion-project-in-waxahachie-texas/",
+			"https://catalog.navarrocollege.edu/current/general-information/navarro-college-locations.html",
+			"https://en.wikipedia.org/wiki/Nelson_University"
 		]
 	}
 ];
